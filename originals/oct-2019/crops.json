@@ -1,0 +1,3560 @@
+{
+  "effective_date": "2019-10-05",
+  "coordinate_order": "left, top, right, bottom",
+  "entries": [
+    {
+      "key": "elia-jafari",
+      "path": "avatars/oct-2019/elia-jafari.jpg",
+      "sheet": "originals/oct-2019/sheet-01.png",
+      "box_ltrb": [
+        2,
+        2,
+        441,
+        441
+      ],
+      "sha256": "21972ebaa6f51b1a6a0c41c361f6241f27fbb26743a8dcf0611bf2cc32c579dd",
+      "label": "Elia Jafari",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/elia-jafari.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/elia-jafari.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/elia-2018-01-09.jpg"
+    },
+    {
+      "key": "adrian-falk",
+      "path": "avatars/oct-2019/adrian-falk.jpg",
+      "sheet": "originals/oct-2019/sheet-05.png",
+      "box_ltrb": [
+        2,
+        2,
+        441,
+        441
+      ],
+      "sha256": "869718f43303ab5059c0649faf1b915b812dd747685fc22d620c3a9cae1aa73f",
+      "label": "Adrian Falk",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/adrian-falk.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/adrian-falk.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/adrian-falk.jpg"
+    },
+    {
+      "key": "alexander-bergman",
+      "path": "avatars/oct-2019/alexander-bergman.jpg",
+      "sheet": "originals/oct-2019/sheet-05.png",
+      "box_ltrb": [
+        445,
+        2,
+        884,
+        441
+      ],
+      "sha256": "39906fe9572914d4e10e4e12cb3795db01f6705acdf172478524683587308023",
+      "label": "Alexander Bergman",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/alexander-bergman.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/alexander-bergman.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/alexander-bergman.jpg"
+    },
+    {
+      "key": "alexander-k",
+      "path": "avatars/oct-2019/alexander-k.jpg",
+      "sheet": "originals/oct-2019/sheet-05.png",
+      "box_ltrb": [
+        889,
+        2,
+        1328,
+        441
+      ],
+      "sha256": "fb0e363e6b549e457d128b1e3268d227ebe0b7079c030cf347372f5083b1c1e9",
+      "label": "Alexander K",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/alexander-k.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/alexander-k.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/alexander-k.jpg"
+    },
+    {
+      "key": "alexander-wikstrom",
+      "path": "avatars/oct-2019/alexander-wikstrom.jpg",
+      "sheet": "originals/oct-2019/sheet-02.png",
+      "box_ltrb": [
+        446,
+        446,
+        885,
+        885
+      ],
+      "sha256": "176b2723ac14819aaae7586caacbd02691add7bb0aa0d703e1bbfce5639dac78",
+      "label": "Alexander Wikström",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/alexander-wikstrom.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/alexander-wikstrom.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/alexander-wikstrom.jpg"
+    },
+    {
+      "key": "ali-quetta",
+      "path": "avatars/oct-2019/ali-quetta.jpg",
+      "sheet": "originals/oct-2019/sheet-05.png",
+      "box_ltrb": [
+        1332,
+        2,
+        1771,
+        441
+      ],
+      "sha256": "430f8a7c8fa9589fee06073fe6c195d9ce909145288fdcec7f3421753564995e",
+      "label": "Ali (Quetta)",
+      "visibility": "Cavalry members only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/ali-quetta.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/ali-quetta.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/ali-quetta.jpg"
+    },
+    {
+      "key": "alice-bennett",
+      "path": "avatars/oct-2019/alice-bennett.jpg",
+      "sheet": "originals/oct-2019/sheet-04.png",
+      "box_ltrb": [
+        2,
+        2,
+        441,
+        441
+      ],
+      "sha256": "17902d0a3c26be903e0233b193b44970cb33727e0add9a81b20b0e57931c7949",
+      "label": "Alice Bennett",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/alice-bennett.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/alice-bennett.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/alice-bennett.jpg"
+    },
+    {
+      "key": "alma-nystrom",
+      "path": "avatars/oct-2019/alma-nystrom.jpg",
+      "sheet": "originals/oct-2019/sheet-27.png",
+      "box_ltrb": [
+        2,
+        2,
+        722,
+        722
+      ],
+      "sha256": "85a984225ce749572ac23a1a10c23039acbab167b9658f01b33daa4d0d141c71",
+      "label": "Alma Nyström",
+      "visibility": "Private family and dialogue only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/alma-nystrom.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/alma-nystrom.jpg"
+    },
+    {
+      "key": "amanda-lindstrom",
+      "path": "avatars/oct-2019/amanda-lindstrom.jpg",
+      "sheet": "originals/oct-2019/sheet-04.png",
+      "box_ltrb": [
+        445,
+        445,
+        885,
+        885
+      ],
+      "sha256": "2b2ce531992089bdd97397a5dcc24113eb3839d25c58efc30512a776fd0dd365",
+      "label": "Amanda Lindström",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/amanda-lindstrom.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/amanda-lindstrom.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/amanda-lindstrom.jpg"
+    },
+    {
+      "key": "amina-jallow",
+      "path": "avatars/oct-2019/amina-jallow.jpg",
+      "sheet": "originals/oct-2019/sheet-05.png",
+      "box_ltrb": [
+        2,
+        445,
+        441,
+        884
+      ],
+      "sha256": "234053278249665fc05a5536ad00a38ab56e94a5cb4654396c4fa87cd3f8994b",
+      "label": "Amina Jallow",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/amina-jallow.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/amina-jallow.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/amina-jallow.jpg"
+    },
+    {
+      "key": "anders-karlsson",
+      "path": "avatars/oct-2019/anders-karlsson.jpg",
+      "sheet": "originals/oct-2019/sheet-05.png",
+      "box_ltrb": [
+        445,
+        445,
+        885,
+        885
+      ],
+      "sha256": "11940456d1dc5aad874d953ca8c9922a09dc139676320e851e0bb3d730dfb360",
+      "label": "Anders Karlsson",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/anders-karlsson.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/anders-karlsson.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/anders-karlsson.jpg"
+    },
+    {
+      "key": "anders-sandberg",
+      "path": "avatars/oct-2019/anders-sandberg.jpg",
+      "sheet": "originals/oct-2019/sheet-05.png",
+      "box_ltrb": [
+        889,
+        445,
+        1328,
+        884
+      ],
+      "sha256": "b59f4dc09ded4e8b72542b3f088a9ee385fc39722fc7dd59b4cf1cd884ad8fd3",
+      "label": "Anders Sandberg",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/anders-sandberg.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/anders-sandberg.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/anders-sandberg.jpg"
+    },
+    {
+      "key": "anna-wikstrom",
+      "path": "avatars/oct-2019/anna-wikstrom.jpg",
+      "sheet": "originals/oct-2019/sheet-05.png",
+      "box_ltrb": [
+        1332,
+        445,
+        1772,
+        885
+      ],
+      "sha256": "64dc0df55d46d0157ddf76555f8f8c5cef59a13819cbdacb5293309099e7057e",
+      "label": "Anna Wikström",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/anna-wikstrom.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/anna-wikstrom.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/anna-wikstrom.jpg"
+    },
+    {
+      "key": "annie",
+      "path": "avatars/oct-2019/annie.jpg",
+      "sheet": "originals/oct-2019/sheet-06.png",
+      "box_ltrb": [
+        2,
+        2,
+        441,
+        441
+      ],
+      "sha256": "d26f09d29c24417eaa8b0e2237c9518b5808a68885aa4452772e92dc69665d53",
+      "label": "Annie",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/annie.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/annie.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/annie.jpg"
+    },
+    {
+      "key": "annika-lindahl",
+      "path": "avatars/oct-2019/annika-lindahl.jpg",
+      "sheet": "originals/oct-2019/sheet-06.png",
+      "box_ltrb": [
+        445,
+        2,
+        884,
+        441
+      ],
+      "sha256": "d56b20655bd8e91d1b41860cc57c60866e6441fce3bd47bce879bdb1d3094e74",
+      "label": "Annika Lindahl",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/annika-lindahl.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/annika-lindahl.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/annika-lindahl.jpg"
+    },
+    {
+      "key": "annika-stromberg",
+      "path": "avatars/oct-2019/annika-stromberg.jpg",
+      "sheet": "originals/oct-2019/sheet-06.png",
+      "box_ltrb": [
+        889,
+        2,
+        1328,
+        441
+      ],
+      "sha256": "8e86f229068a9f380c72b380ca7c7c78fe77ea6fa1dcdccfdcf63d873176305d",
+      "label": "Annika Strömberg",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/annika-stromberg.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/annika-stromberg.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/annika-stromberg.jpg"
+    },
+    {
+      "key": "anton-bergstrom",
+      "path": "avatars/oct-2019/anton-bergstrom.jpg",
+      "sheet": "originals/oct-2019/sheet-02.png",
+      "box_ltrb": [
+        1332,
+        2,
+        1772,
+        442
+      ],
+      "sha256": "bb4a3b52dc95948d8e8d3522c7f94de1cbcec0c311af1493b1e144fa364f738f",
+      "label": "Anton Bergström",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/anton-bergstrom.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/anton-bergstrom.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/anton-bergstrom.jpg"
+    },
+    {
+      "key": "arash-rezai",
+      "path": "avatars/oct-2019/arash-rezai.jpg",
+      "sheet": "originals/oct-2019/sheet-06.png",
+      "box_ltrb": [
+        1332,
+        2,
+        1771,
+        441
+      ],
+      "sha256": "dcbe4ca342ec82ce9f4614f464253326bc1b7762978c2cce3ac509bc63159d9c",
+      "label": "Arash Rezai",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/arash-rezai.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/arash-rezai.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/arash-rezai.jpg"
+    },
+    {
+      "key": "arezoo",
+      "path": "avatars/oct-2019/arezoo.jpg",
+      "sheet": "originals/oct-2019/sheet-06.png",
+      "box_ltrb": [
+        2,
+        445,
+        441,
+        884
+      ],
+      "sha256": "51544403653cd5208218a535bf11b7e678b547b2fb13650959141b1295e1be3f",
+      "label": "Arezoo",
+      "visibility": "Cavalry members only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/arezoo.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/arezoo.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/arezoo.jpg"
+    },
+    {
+      "key": "arman-rahimi",
+      "path": "avatars/oct-2019/arman-rahimi.jpg",
+      "sheet": "originals/oct-2019/sheet-01.png",
+      "box_ltrb": [
+        1332,
+        2,
+        1771,
+        441
+      ],
+      "sha256": "5c52928d55d95c3635fde72d3a9b5aa162caa05c17ec56e810ad6226a8dbe54c",
+      "label": "Arman Rahimi",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/arman-rahimi.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/arman-rahimi.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/arman-rahimi.jpg"
+    },
+    {
+      "key": "armans-mamma",
+      "path": "avatars/oct-2019/armans-mamma.jpg",
+      "sheet": "originals/oct-2019/sheet-06.png",
+      "box_ltrb": [
+        445,
+        445,
+        885,
+        885
+      ],
+      "sha256": "1cb7d2490fdd91fcf7ea3cfd134344557aaa2ae39b559198b7234038b3fb4f85",
+      "label": "Armans mamma",
+      "visibility": "Private family and dialogue only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/armans-mamma.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/armans-mamma.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/armans-mamma.jpg"
+    },
+    {
+      "key": "ayesha-siddiqui",
+      "path": "avatars/oct-2019/ayesha-siddiqui.jpg",
+      "sheet": "originals/oct-2019/sheet-06.png",
+      "box_ltrb": [
+        889,
+        445,
+        1328,
+        884
+      ],
+      "sha256": "5fbd87338746235082ff7ba6964ee3073e4d9a6b390c0ee03556738e33ce02a8",
+      "label": "Ayesha Siddiqui",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/ayesha-siddiqui.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/ayesha-siddiqui.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/ayesha-siddiqui.jpg"
+    },
+    {
+      "key": "babak",
+      "path": "avatars/oct-2019/babak.jpg",
+      "sheet": "originals/oct-2019/sheet-06.png",
+      "box_ltrb": [
+        1332,
+        445,
+        1772,
+        885
+      ],
+      "sha256": "d12420bd1e3d6ff832bd7f6aa49ab62862db0e3552594475516bdee57cfa348e",
+      "label": "Babak",
+      "visibility": "Cavalry members only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/babak.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/babak.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/babak.jpg"
+    },
+    {
+      "key": "basira-jawadi",
+      "path": "avatars/oct-2019/basira-jawadi.jpg",
+      "sheet": "originals/oct-2019/sheet-03.png",
+      "box_ltrb": [
+        889,
+        445,
+        1329,
+        885
+      ],
+      "sha256": "a2924cdc5ce9da603298b0d9b35c5462e303197f14e0f2b29d8c756c5b6e3ed4",
+      "label": "Basira Jawadi",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/basira-jawadi.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/basira-jawadi.jpg"
+    },
+    {
+      "key": "bilal-ahmed",
+      "path": "avatars/oct-2019/bilal-ahmed.jpg",
+      "sheet": "originals/oct-2019/sheet-07.png",
+      "box_ltrb": [
+        2,
+        2,
+        441,
+        441
+      ],
+      "sha256": "664285c590c1447fda38d64744826f0f3f59efa34aed0b63177579dec47f3bb0",
+      "label": "Bilal Ahmed",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/bilal-ahmed.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/bilal-ahmed.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/bilal-ahmed.jpg"
+    },
+    {
+      "key": "budgetbuilder98",
+      "path": "avatars/oct-2019/budgetbuilder98.jpg",
+      "sheet": "originals/oct-2019/sheet-28.png",
+      "box_ltrb": [
+        446,
+        2,
+        885,
+        441
+      ],
+      "sha256": "3d65dfa382028c518308e028ae0bcaa6a935b1adc3b1907f38cf0a04383e2019",
+      "label": "budgetbuilder98",
+      "visibility": "Existing profile scope only; anonymous non-face account image",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/budgetbuilder98.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/budgetbuilder98.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/budgetbuilder98.jpg"
+    },
+    {
+      "key": "cavalry-ilyas",
+      "path": "avatars/oct-2019/cavalry-ilyas.jpg",
+      "sheet": "originals/oct-2019/sheet-28.png",
+      "box_ltrb": [
+        889,
+        2,
+        1328,
+        441
+      ],
+      "sha256": "f51915b41dee906fb929d87b88692b5a609eb7c0e6f88d21a33970d1a33ece81",
+      "label": "@cavalry_ilyas",
+      "visibility": "Existing profile scope only; anonymous non-face account image",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/cavalry-ilyas.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/cavalry-ilyas.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/cavalry-ilyas.jpg"
+    },
+    {
+      "key": "charlotte-bergstrom",
+      "path": "avatars/oct-2019/charlotte-bergstrom.jpg",
+      "sheet": "originals/oct-2019/sheet-29.png",
+      "box_ltrb": [
+        2,
+        2,
+        625,
+        625
+      ],
+      "sha256": "0b4c7307e0c5075a46dd117dbcd434cf7aad2a897d4d46887d25857d1649d5f5",
+      "label": "Charlotte Bergström",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/charlotte-bergstrom.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/charlotte-bergstrom.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/charlotte-bergstrom.jpg"
+    },
+    {
+      "key": "daniel-whitaker",
+      "path": "avatars/oct-2019/daniel-whitaker.jpg",
+      "sheet": "originals/oct-2019/sheet-04.png",
+      "box_ltrb": [
+        2,
+        445,
+        441,
+        884
+      ],
+      "sha256": "dac10b982c1b98cac1eaddd2c33eb1b7ac8207c7231639faea505b531d2bfd02",
+      "label": "Daniel Whitaker",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/daniel-whitaker.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/daniel-whitaker.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/daniel-whitaker.jpg"
+    },
+    {
+      "key": "david-lindberg",
+      "path": "avatars/oct-2019/david-lindberg.jpg",
+      "sheet": "originals/oct-2019/sheet-07.png",
+      "box_ltrb": [
+        1332,
+        2,
+        1771,
+        441
+      ],
+      "sha256": "1e5305d77404760a365e9f318b63c97692b039e1075fddb4337503d9eca333a9",
+      "label": "David Lindberg",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/david-lindberg.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/david-lindberg.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/david-lindberg.jpg"
+    },
+    {
+      "key": "david-silver",
+      "path": "avatars/oct-2019/david-silver.jpg",
+      "sheet": "originals/oct-2019/sheet-25.png",
+      "box_ltrb": [
+        446,
+        2,
+        885,
+        441
+      ],
+      "sha256": "e76f42a1f5efcf93eda192888a7f4c640881322b9fa586c5d4b62ea17d203d60",
+      "label": "David Silver",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/david-silver.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/david-silver.jpg",
+      "additional_identity_source": "https://www.davidsilver.uk/"
+    },
+    {
+      "key": "demis-hassabis",
+      "path": "avatars/oct-2019/demis-hassabis.jpg",
+      "sheet": "originals/oct-2019/sheet-07.png",
+      "box_ltrb": [
+        2,
+        445,
+        442,
+        885
+      ],
+      "sha256": "7a0e7d1fc9c252657f7f100fdf4aa665aea25d7edaf0be3af0226c3a5d88b97b",
+      "label": "Demis Hassabis",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/demis-hassabis.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/demis-hassabis.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/demis-hassabis.jpg"
+    },
+    {
+      "key": "dennis-pettersson",
+      "path": "avatars/oct-2019/dennis-pettersson.jpg",
+      "sheet": "originals/oct-2019/sheet-07.png",
+      "box_ltrb": [
+        446,
+        445,
+        885,
+        884
+      ],
+      "sha256": "cb71811f69f1cc1158bccb54e30fca8ba80ae4c36d85f27728259203c8166f77",
+      "label": "Dennis Pettersson",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/dennis-pettersson.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/dennis-pettersson.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/dennis-pettersson.jpg"
+    },
+    {
+      "key": "dilshod-rahimov",
+      "path": "avatars/oct-2019/dilshod-rahimov.jpg",
+      "sheet": "originals/oct-2019/sheet-07.png",
+      "box_ltrb": [
+        889,
+        445,
+        1328,
+        884
+      ],
+      "sha256": "d1505b541d4d6a7c88ec20474562238a3458323deea4a3e4cd34fcb127dc3b4c",
+      "label": "Dilshod Rahimov",
+      "visibility": "Cavalry members only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/dilshod-rahimov.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/dilshod-rahimov.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/dilshod-rahimov.jpg"
+    },
+    {
+      "key": "eleanor-price",
+      "path": "avatars/oct-2019/eleanor-price.jpg",
+      "sheet": "originals/oct-2019/sheet-07.png",
+      "box_ltrb": [
+        1332,
+        445,
+        1772,
+        885
+      ],
+      "sha256": "13383a4f7d27e45638f04107bf761f68da1e75a9ca42a5d4e39913c040f39828",
+      "label": "Eleanor Price",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/eleanor-price.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/eleanor-price.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/eleanor-price.jpg"
+    },
+    {
+      "key": "elham-r",
+      "path": "avatars/oct-2019/elham-r.jpg",
+      "sheet": "originals/oct-2019/sheet-08.png",
+      "box_ltrb": [
+        2,
+        2,
+        441,
+        441
+      ],
+      "sha256": "24589ab3255d77da0e7e92e8e44f086845f4ff632fc14155c24fae8fd1311132",
+      "label": "Elham R.",
+      "visibility": "Cavalry members only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/elham-r.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/elham-r.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/elham-r.jpg"
+    },
+    {
+      "key": "elias-mansson",
+      "path": "avatars/oct-2019/elias-mansson.jpg",
+      "sheet": "originals/oct-2019/sheet-08.png",
+      "box_ltrb": [
+        446,
+        2,
+        885,
+        441
+      ],
+      "sha256": "087b2efc058bbf122a6e3c89f1a5a14c309925e903a526e8e299633ddb080391",
+      "label": "Elias Månsson",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/elias-mansson.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/elias-mansson.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/elias-mansson.jpg"
+    },
+    {
+      "key": "elin-bergqvist",
+      "path": "avatars/oct-2019/elin-bergqvist.jpg",
+      "sheet": "originals/oct-2019/sheet-08.png",
+      "box_ltrb": [
+        889,
+        2,
+        1328,
+        441
+      ],
+      "sha256": "c3a12470e60912aae376f8bd98c26ef034d5b18698c4ed6c5f8a25ebf8f33d6a",
+      "label": "Elin Bergqvist",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/elin-bergqvist.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/elin-bergqvist.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/elin-bergqvist.jpg"
+    },
+    {
+      "key": "elin-forsen",
+      "path": "avatars/oct-2019/elin-forsen.jpg",
+      "sheet": "originals/oct-2019/sheet-08.png",
+      "box_ltrb": [
+        1332,
+        2,
+        1771,
+        441
+      ],
+      "sha256": "8394a65543b0bf175a4c6fed1ec07e4cb82e2848b9a47efe418de111716f19ab",
+      "label": "Elin Forsén",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/elin-forsen.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/elin-forsen.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/elin-forsen.jpg"
+    },
+    {
+      "key": "elisabeth-holmgren",
+      "path": "avatars/oct-2019/elisabeth-holmgren.jpg",
+      "sheet": "originals/oct-2019/sheet-08.png",
+      "box_ltrb": [
+        2,
+        445,
+        442,
+        885
+      ],
+      "sha256": "82478bbaf6cae3c0013c874a5ecc7866f4239dfa4ac6d1a90dad8c463998f5a3",
+      "label": "Elisabeth Holmgren",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/elisabeth-holmgren.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/elisabeth-holmgren.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/elisabeth-holmgren.jpg"
+    },
+    {
+      "key": "emil-hakansson",
+      "path": "avatars/oct-2019/emil-hakansson.jpg",
+      "sheet": "originals/oct-2019/sheet-02.png",
+      "box_ltrb": [
+        2,
+        446,
+        441,
+        885
+      ],
+      "sha256": "c2936acd4c7181cae5f408ced1311ce6f95c2da7cefdd47303774226a5cef7d2",
+      "label": "Emil Håkansson",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/emil-hakansson.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/emil-hakansson.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/emil-hakansson.jpg"
+    },
+    {
+      "key": "emily-carter",
+      "path": "avatars/oct-2019/emily-carter.jpg",
+      "sheet": "originals/oct-2019/sheet-08.png",
+      "box_ltrb": [
+        446,
+        445,
+        885,
+        884
+      ],
+      "sha256": "48aade73d6fa033001a6f5a20eaa577d18a67a67fa45dfff8c5b6aa9b0ff2466",
+      "label": "Emily Carter",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/emily-carter.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/emily-carter.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/emily-carter.jpg"
+    },
+    {
+      "key": "emily-foster",
+      "path": "avatars/oct-2019/emily-foster.jpg",
+      "sheet": "originals/oct-2019/sheet-02.png",
+      "box_ltrb": [
+        889,
+        446,
+        1328,
+        885
+      ],
+      "sha256": "b9d7e0c5500b2dd87259a4d1445a0a414407a97f02156a2a8f68da41cd809fa9",
+      "label": "Emily Foster",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/emily-foster.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/emily-foster.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/emily-foster.jpg"
+    },
+    {
+      "key": "emma-lundqvist",
+      "path": "avatars/oct-2019/emma-lundqvist.jpg",
+      "sheet": "originals/oct-2019/sheet-08.png",
+      "box_ltrb": [
+        889,
+        445,
+        1328,
+        884
+      ],
+      "sha256": "23d78f8880e858ba934d86a70fc04253601e63f785f8a7259e824d58f9bdfeb0",
+      "label": "Emma Lundqvist",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/emma-lundqvist.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/emma-lundqvist.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/emma-lundqvist.jpg"
+    },
+    {
+      "key": "erik-lundgren",
+      "path": "avatars/oct-2019/erik-lundgren.jpg",
+      "sheet": "originals/oct-2019/sheet-08.png",
+      "box_ltrb": [
+        1332,
+        445,
+        1772,
+        885
+      ],
+      "sha256": "a90c6a93d4242f4fe7927747ccae3b000684acce233c0747d00ad36f8c6f6e27",
+      "label": "Erik Lundgren",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/erik-lundgren.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/erik-lundgren.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/erik-lundgren.jpg"
+    },
+    {
+      "key": "erik-norberg",
+      "path": "avatars/oct-2019/erik-norberg.jpg",
+      "sheet": "originals/oct-2019/sheet-09.png",
+      "box_ltrb": [
+        2,
+        2,
+        441,
+        441
+      ],
+      "sha256": "43af315d648c274a8bf9ba41af66c3e5ee04cc03acb2497e49cdd1ee982bca0a",
+      "label": "Erik Norberg",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/erik-norberg.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/erik-norberg.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/erik-norberg.jpg"
+    },
+    {
+      "key": "erik-solheim",
+      "path": "avatars/oct-2019/erik-solheim.jpg",
+      "sheet": "originals/oct-2019/sheet-09.png",
+      "box_ltrb": [
+        446,
+        2,
+        885,
+        441
+      ],
+      "sha256": "050623cc8bf69158929ae44e7b8f52e40e0f49c9a8665683c84ed35237df5d42",
+      "label": "Erik Solheim",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/erik-solheim.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/erik-solheim.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/erik-solheim.jpg"
+    },
+    {
+      "key": "ewa-zielinska",
+      "path": "avatars/oct-2019/ewa-zielinska.jpg",
+      "sheet": "originals/oct-2019/sheet-25.png",
+      "box_ltrb": [
+        446,
+        446,
+        885,
+        885
+      ],
+      "sha256": "29778ff4e7a477c647f97f3c90c3551ddb562bae7b984efddb3fbfa6d208f21c",
+      "label": "Ewa Zielińska",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/ewa-zielinska.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/ewa-zielinska.jpg"
+    },
+    {
+      "key": "faraz-mirza",
+      "path": "avatars/oct-2019/faraz-mirza.jpg",
+      "sheet": "originals/oct-2019/sheet-09.png",
+      "box_ltrb": [
+        889,
+        2,
+        1328,
+        441
+      ],
+      "sha256": "01be0d852e781ffa1a525d5b89c222d8d70a2bc125dad2cec1e89f60503b218e",
+      "label": "Faraz Mirza",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/faraz-mirza.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/faraz-mirza.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/faraz-mirza.jpg"
+    },
+    {
+      "key": "farid-mashhadi",
+      "path": "avatars/oct-2019/farid-mashhadi.jpg",
+      "sheet": "originals/oct-2019/sheet-09.png",
+      "box_ltrb": [
+        1332,
+        2,
+        1771,
+        441
+      ],
+      "sha256": "84c50ae7e3872abea2243c430e9391a4bf9d46c9e2ad8b94d319d8061a4bce51",
+      "label": "Farid Mashhadi",
+      "visibility": "Cavalry members only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/farid-mashhadi.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/farid-mashhadi.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/farid-mashhadi.jpg"
+    },
+    {
+      "key": "farida",
+      "path": "avatars/oct-2019/farida.jpg",
+      "sheet": "originals/oct-2019/sheet-02.png",
+      "box_ltrb": [
+        446,
+        2,
+        885,
+        441
+      ],
+      "sha256": "2868dcdccdee0dc440310e035d94bd05f1cbf922d4de8beaa6d0a27401ae2f96",
+      "label": "Farida",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/farida.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/farida.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/farida.jpg"
+    },
+    {
+      "key": "farzana-ahmadi",
+      "path": "avatars/oct-2019/farzana-ahmadi.jpg",
+      "sheet": "originals/oct-2019/sheet-09.png",
+      "box_ltrb": [
+        2,
+        445,
+        442,
+        885
+      ],
+      "sha256": "e6d5d7f84f725fcc59b9cdc802d930163f56e24f217a6e5a0d9b078808ad6e7a",
+      "label": "Farzana Ahmadi",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/farzana-ahmadi.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/farzana-ahmadi.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/farzana-ahmadi.jpg"
+    },
+    {
+      "key": "farzana-saeedi",
+      "path": "avatars/oct-2019/farzana-saeedi.jpg",
+      "sheet": "originals/oct-2019/sheet-09.png",
+      "box_ltrb": [
+        446,
+        445,
+        885,
+        884
+      ],
+      "sha256": "61eda11e5d428ef3f88b98279518e830201fb81a1a91501283f608daf21364b8",
+      "label": "Farzana Saeedi",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/farzana-saeedi.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/farzana-saeedi.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/farzana-saeedi.jpg"
+    },
+    {
+      "key": "felicia-andersson",
+      "path": "avatars/oct-2019/felicia-andersson.jpg",
+      "sheet": "originals/oct-2019/sheet-09.png",
+      "box_ltrb": [
+        889,
+        445,
+        1328,
+        884
+      ],
+      "sha256": "3cb260df00b3186896061f74f4a24f56b484e79670dcd54dc92f4350a18bdac2",
+      "label": "Felicia Andersson",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/felicia-andersson.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/felicia-andersson.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/felicia-andersson.jpg"
+    },
+    {
+      "key": "felix-lundgren",
+      "path": "avatars/oct-2019/felix-lundgren.jpg",
+      "sheet": "originals/oct-2019/sheet-09.png",
+      "box_ltrb": [
+        1332,
+        445,
+        1772,
+        885
+      ],
+      "sha256": "36e48a09b1b2fa096a5a4dbb83c3178a2b69e243f3ebd51477ae7e3c8a28e352",
+      "label": "Felix Lundgren",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/felix-lundgren.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/felix-lundgren.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/felix-lundgren.jpg"
+    },
+    {
+      "key": "fereshta-rahimi",
+      "path": "avatars/oct-2019/fereshta-rahimi.jpg",
+      "sheet": "originals/oct-2019/sheet-10.png",
+      "box_ltrb": [
+        3,
+        2,
+        441,
+        440
+      ],
+      "sha256": "3519bcfea65054728ecaab47d9de1a87d38048a31c817566c93223b414fdd6b1",
+      "label": "Fereshta Rahimi",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/fereshta-rahimi.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/fereshta-rahimi.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/fereshta-rahimi.jpg"
+    },
+    {
+      "key": "filip",
+      "path": "avatars/oct-2019/filip.jpg",
+      "sheet": "originals/oct-2019/sheet-10.png",
+      "box_ltrb": [
+        446,
+        2,
+        884,
+        440
+      ],
+      "sha256": "3ba26dbcfdbd24795483ec7035abe6ccb3c45e12d9769a41d068e7f4acbdd4c8",
+      "label": "Filip",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/filip.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/filip.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/filip.jpg"
+    },
+    {
+      "key": "geoffrey-hinton",
+      "path": "avatars/oct-2019/geoffrey-hinton.jpg",
+      "sheet": "originals/oct-2019/sheet-10.png",
+      "box_ltrb": [
+        889,
+        2,
+        1327,
+        440
+      ],
+      "sha256": "8cef196c82135f071eae630e6aa854bc8f6050f6f66004ec7724abe33faf835b",
+      "label": "Geoffrey Hinton",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/geoffrey-hinton.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/geoffrey-hinton.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/geoffrey-hinton.jpg"
+    },
+    {
+      "key": "grace-kim",
+      "path": "avatars/oct-2019/grace-kim.jpg",
+      "sheet": "originals/oct-2019/sheet-10.png",
+      "box_ltrb": [
+        1333,
+        2,
+        1771,
+        440
+      ],
+      "sha256": "ec1f42aa93cbee5de8d148b530ebabc3a9e43bf0d3869ca53d3d7196e041f963",
+      "label": "Grace Kim",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/grace-kim.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/grace-kim.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/grace-kim.jpg"
+    },
+    {
+      "key": "gulnora-saidova",
+      "path": "avatars/oct-2019/gulnora-saidova.jpg",
+      "sheet": "originals/oct-2019/sheet-10.png",
+      "box_ltrb": [
+        2,
+        444,
+        442,
+        884
+      ],
+      "sha256": "211899bb8a725956dac066bf28bcaf01d8829e838597ca96a4867a2df9cc4507",
+      "label": "Gulnora Saidova",
+      "visibility": "Cavalry members only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/gulnora-saidova.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/gulnora-saidova.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/gulnora-saidova.jpg"
+    },
+    {
+      "key": "gunvor-strandh",
+      "path": "avatars/oct-2019/gunvor-strandh.jpg",
+      "sheet": "originals/oct-2019/sheet-10.png",
+      "box_ltrb": [
+        446,
+        444,
+        885,
+        883
+      ],
+      "sha256": "bc543aee3b3c736f9fbd7c750aad701cbdcbc3d7154404b5d79590282e34b607",
+      "label": "Gunvor Strandh",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/gunvor-strandh.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/gunvor-strandh.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/gunvor-strandh.jpg"
+    },
+    {
+      "key": "gustav-ahlqvist",
+      "path": "avatars/oct-2019/gustav-ahlqvist.jpg",
+      "sheet": "originals/oct-2019/sheet-26.png",
+      "box_ltrb": [
+        2,
+        2,
+        440,
+        440
+      ],
+      "sha256": "1f3a76faa826c57af30ee4056ac7554921c9bc20aef27fb249adcc16f6dd5e28",
+      "label": "Gustav Ahlqvist",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/gustav-ahlqvist.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/gustav-ahlqvist.jpg"
+    },
+    {
+      "key": "hamid-azizi",
+      "path": "avatars/oct-2019/hamid-azizi.jpg",
+      "sheet": "originals/oct-2019/sheet-10.png",
+      "box_ltrb": [
+        889,
+        444,
+        1328,
+        883
+      ],
+      "sha256": "513706ca95b0deb69b3912e1a66c1a65625012b3bae42b096b17691726f53eea",
+      "label": "Hamid Azizi",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/hamid-azizi.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/hamid-azizi.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/hamid-azizi.jpg"
+    },
+    {
+      "key": "hamid-hazaragi",
+      "path": "avatars/oct-2019/hamid-hazaragi.jpg",
+      "sheet": "originals/oct-2019/sheet-10.png",
+      "box_ltrb": [
+        1332,
+        444,
+        1772,
+        884
+      ],
+      "sha256": "03fdecbb4f9402922fbdc317ec346c43397aec54a8f442acbc923ae5bcf214b1",
+      "label": "Hamid Hazaragi",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/hamid-hazaragi.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/hamid-hazaragi.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/hamid-hazaragi.jpg"
+    },
+    {
+      "key": "hamid-nazari",
+      "path": "avatars/oct-2019/hamid-nazari.jpg",
+      "sheet": "originals/oct-2019/sheet-11.png",
+      "box_ltrb": [
+        2,
+        2,
+        441,
+        441
+      ],
+      "sha256": "02070b8ea6cca7f29c661df25a5d96530ef00c5364bfa59072f26c1b194c7fee",
+      "label": "Hamid Nazari",
+      "visibility": "Cavalry members only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/hamid-nazari.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/hamid-nazari.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/hamid-nazari.jpg"
+    },
+    {
+      "key": "harpreet-kaur",
+      "path": "avatars/oct-2019/harpreet-kaur.jpg",
+      "sheet": "originals/oct-2019/sheet-11.png",
+      "box_ltrb": [
+        445,
+        2,
+        884,
+        441
+      ],
+      "sha256": "640bd7fc3d60e1c14ed3fa6b299f6286665655cce493814a99c42e361d3dca68",
+      "label": "Harpreet Kaur",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/harpreet-kaur.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/harpreet-kaur.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/harpreet-kaur.jpg"
+    },
+    {
+      "key": "hasan-jaghori-thread",
+      "path": "avatars/oct-2019/hasan-jaghori-thread.jpg",
+      "sheet": "originals/oct-2019/sheet-11.png",
+      "box_ltrb": [
+        889,
+        2,
+        1328,
+        441
+      ],
+      "sha256": "08a89eb4eb04598de9af95344218e366449031fd1493b81559e6b4a42df05c81",
+      "label": "Hasan (Jaghori thread)",
+      "visibility": "Cavalry members only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/hasan-jaghori-thread.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/hasan-jaghori-thread.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/hasan-jaghori-thread.jpg"
+    },
+    {
+      "key": "helen-whitmore",
+      "path": "avatars/oct-2019/helen-whitmore.jpg",
+      "sheet": "originals/oct-2019/sheet-03.png",
+      "box_ltrb": [
+        889,
+        2,
+        1328,
+        441
+      ],
+      "sha256": "72615a0a9782d48cf97e8d4d0d35e24ab25c5e720e4c16cf02d8005f421d55b2",
+      "label": "Helen Whitmore",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/helen-whitmore.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/helen-whitmore.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/helen-whitmore.jpg"
+    },
+    {
+      "key": "helena-norberg",
+      "path": "avatars/oct-2019/helena-norberg.jpg",
+      "sheet": "originals/oct-2019/sheet-11.png",
+      "box_ltrb": [
+        1332,
+        2,
+        1771,
+        441
+      ],
+      "sha256": "3ddce594f87ec1024cd28c5058f1582a321d74df9f7c86c819b5338ca8e3893d",
+      "label": "Helena Norberg",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/helena-norberg.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/helena-norberg.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/helena-norberg.jpg"
+    },
+    {
+      "key": "henrietta-vos",
+      "path": "avatars/oct-2019/henrietta-vos.jpg",
+      "sheet": "originals/oct-2019/sheet-25.png",
+      "box_ltrb": [
+        889,
+        2,
+        1328,
+        441
+      ],
+      "sha256": "e42fc636669b4fe06f849c021db77e2427783efe027a1d2e84f0b3c5c68319eb",
+      "label": "Henrietta Vos",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/henrietta-vos.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/henrietta-vos.jpg"
+    },
+    {
+      "key": "henrik-bergqvist",
+      "path": "avatars/oct-2019/henrik-bergqvist.jpg",
+      "sheet": "originals/oct-2019/sheet-11.png",
+      "box_ltrb": [
+        2,
+        445,
+        441,
+        884
+      ],
+      "sha256": "83bf9aeb66f3b389178c990e5bcf34531045affdbd77aba47ec2f8fb901a4bf1",
+      "label": "Henrik Bergqvist",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/henrik-bergqvist.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/henrik-bergqvist.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/henrik-bergqvist.jpg"
+    },
+    {
+      "key": "henrik-dahl",
+      "path": "avatars/oct-2019/henrik-dahl.jpg",
+      "sheet": "originals/oct-2019/sheet-11.png",
+      "box_ltrb": [
+        445,
+        445,
+        885,
+        885
+      ],
+      "sha256": "b95a6fcbcdea0a980b7413bd9759c3c02b56a051c7e90097d7e045db5c128fbc",
+      "label": "Henrik Dahl",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/henrik-dahl.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/henrik-dahl.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/henrik-dahl.jpg"
+    },
+    {
+      "key": "henrik-forsberg",
+      "path": "avatars/oct-2019/henrik-forsberg.jpg",
+      "sheet": "originals/oct-2019/sheet-11.png",
+      "box_ltrb": [
+        889,
+        445,
+        1328,
+        884
+      ],
+      "sha256": "07467b6b10d9fa2141c501ac732688389d749fe97572babf53090555df5678d4",
+      "label": "Henrik Forsberg",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/henrik-forsberg.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/henrik-forsberg.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/henrik-forsberg.jpg"
+    },
+    {
+      "key": "ibrahim-sanyang",
+      "path": "avatars/oct-2019/ibrahim-sanyang.jpg",
+      "sheet": "originals/oct-2019/sheet-02.png",
+      "box_ltrb": [
+        2,
+        2,
+        442,
+        442
+      ],
+      "sha256": "d8169809c98d819f0acab118c4561b7bfcb46c187fe1fdceade53b6e1627097f",
+      "label": "Ibrahim Sanyang",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/ibrahim-sanyang.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/ibrahim-sanyang.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/ibrahim-sanyang.jpg"
+    },
+    {
+      "key": "ibrahims-mamma",
+      "path": "avatars/oct-2019/ibrahims-mamma.jpg",
+      "sheet": "originals/oct-2019/sheet-11.png",
+      "box_ltrb": [
+        1332,
+        445,
+        1772,
+        885
+      ],
+      "sha256": "9ac5396896b6fcd30c6917e9c3660c5a714f717035ac03c6dabecb31671b3316",
+      "label": "Ibrahims mamma",
+      "visibility": "Private family and dialogue only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/ibrahims-mamma.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/ibrahims-mamma.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/ibrahims-mamma.jpg"
+    },
+    {
+      "key": "ilya-sutskever",
+      "path": "avatars/oct-2019/ilya-sutskever.jpg",
+      "sheet": "originals/oct-2019/sheet-03.png",
+      "box_ltrb": [
+        2,
+        2,
+        441,
+        441
+      ],
+      "sha256": "1209bd04b40409799ba3a8d05c6c77b77a49b3225b46e870c74196992e0fb577",
+      "label": "Ilya Sutskever",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/ilya-sutskever.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/ilya-sutskever.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/ilya-sutskever.jpg"
+    },
+    {
+      "key": "ingrid-haugen",
+      "path": "avatars/oct-2019/ingrid-haugen.jpg",
+      "sheet": "originals/oct-2019/sheet-25.png",
+      "box_ltrb": [
+        1332,
+        2,
+        1772,
+        442
+      ],
+      "sha256": "03c0da51bc44e9cf363f83446845485d0d650c17decc5838f838167e095188bd",
+      "label": "Ingrid Haugen",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/ingrid-haugen.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/ingrid-haugen.jpg"
+    },
+    {
+      "key": "ingrid-solberg",
+      "path": "avatars/oct-2019/ingrid-solberg.jpg",
+      "sheet": "originals/oct-2019/sheet-12.png",
+      "box_ltrb": [
+        2,
+        2,
+        441,
+        441
+      ],
+      "sha256": "e43615f2665118b5a58d2120a2f9558491545c0c3734f7f9873eff7ad30c638f",
+      "label": "Ingrid Solberg",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/ingrid-solberg.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/ingrid-solberg.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/ingrid-solberg.jpg"
+    },
+    {
+      "key": "isabel-moreno",
+      "path": "avatars/oct-2019/isabel-moreno.jpg",
+      "sheet": "originals/oct-2019/sheet-12.png",
+      "box_ltrb": [
+        446,
+        2,
+        885,
+        441
+      ],
+      "sha256": "b519ff26500c69711830373efe7d56ae6fb4b0bf3e136059251830e0db14cdb0",
+      "label": "Isabel Moreno",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/isabel-moreno.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/isabel-moreno.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/isabel-moreno.jpg"
+    },
+    {
+      "key": "jae-won-park",
+      "path": "avatars/oct-2019/jae-won-park.jpg",
+      "sheet": "originals/oct-2019/sheet-12.png",
+      "box_ltrb": [
+        889,
+        2,
+        1328,
+        441
+      ],
+      "sha256": "df5f455e1f8a820039941b12205324252a1030bb9fe28b33fb1fb5320d481b44",
+      "label": "Jae-won Park",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/jae-won-park.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/jae-won-park.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/jae-won-park.jpg"
+    },
+    {
+      "key": "james-mercer",
+      "path": "avatars/oct-2019/james-mercer.jpg",
+      "sheet": "originals/oct-2019/sheet-12.png",
+      "box_ltrb": [
+        1332,
+        2,
+        1771,
+        441
+      ],
+      "sha256": "6f74f421b8906dad407c8f33edbce1cceff81f580f5eed6a392366db42488f1f",
+      "label": "James Mercer",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/james-mercer.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/james-mercer.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/james-mercer.jpg"
+    },
+    {
+      "key": "jantepolisen",
+      "path": "avatars/oct-2019/jantepolisen.jpg",
+      "sheet": "originals/oct-2019/sheet-27.png",
+      "box_ltrb": [
+        1450,
+        2,
+        2170,
+        722
+      ],
+      "sha256": "e861d74aaa89449dff32423e1be3d60aa464832226dc1ca016465fb8472a6940",
+      "label": "u/jantepolisen",
+      "visibility": "Existing profile scope only; anonymous non-face account image",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/jantepolisen.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/jantepolisen.jpg"
+    },
+    {
+      "key": "javad-ahmadi",
+      "path": "avatars/oct-2019/javad-ahmadi.jpg",
+      "sheet": "originals/oct-2019/sheet-12.png",
+      "box_ltrb": [
+        2,
+        445,
+        442,
+        885
+      ],
+      "sha256": "d46beaf2c987c5c7e89fd35f6150c39de9caab5d9405a47a33ea269788d338ac",
+      "label": "Javad Ahmadi",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/javad-ahmadi.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/javad-ahmadi.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/javad-ahmadi.jpg"
+    },
+    {
+      "key": "jawad-hosseini",
+      "path": "avatars/oct-2019/jawad-hosseini.jpg",
+      "sheet": "originals/oct-2019/sheet-12.png",
+      "box_ltrb": [
+        446,
+        445,
+        885,
+        884
+      ],
+      "sha256": "705d32dad49007c6d2d87eb62cf19898d8ff151eaa2c4a89957e244ed82f2217",
+      "label": "Jawad Hosseini",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/jawad-hosseini.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/jawad-hosseini.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/jawad-hosseini.jpg"
+    },
+    {
+      "key": "jensen-huang",
+      "path": "avatars/oct-2019/jensen-huang.jpg",
+      "sheet": "originals/oct-2019/sheet-12.png",
+      "box_ltrb": [
+        889,
+        445,
+        1328,
+        884
+      ],
+      "sha256": "874a15fadacf2d4e94be4bebdbeebb0a3e2cc465714cd301c3ac5df00c3d74fd",
+      "label": "Jensen Huang",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/jensen-huang.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/jensen-huang.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/jensen-huang.jpg"
+    },
+    {
+      "key": "jessica-miller",
+      "path": "avatars/oct-2019/jessica-miller.jpg",
+      "sheet": "originals/oct-2019/sheet-12.png",
+      "box_ltrb": [
+        1332,
+        445,
+        1772,
+        885
+      ],
+      "sha256": "1cddf8b3c188849f2a14226b4c9fd2d0c17e1cc2151d7688a0fdbbaeaaec8de6",
+      "label": "Jessica Miller",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/jessica-miller.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/jessica-miller.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/jessica-miller.jpg"
+    },
+    {
+      "key": "joel-nystrom",
+      "path": "avatars/oct-2019/joel-nystrom.jpg",
+      "sheet": "originals/oct-2019/sheet-01.png",
+      "box_ltrb": [
+        2,
+        445,
+        441,
+        884
+      ],
+      "sha256": "d85ae5c612f05d6bc0f1603f4a0b97c78d73aedc7415e4a2cd9cfb2d12a92b5d",
+      "label": "Joel Nyström",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/joel-nystrom.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/joel-nystrom.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/joel-nystrom.jpg"
+    },
+    {
+      "key": "johan",
+      "path": "avatars/oct-2019/johan.jpg",
+      "sheet": "originals/oct-2019/sheet-13.png",
+      "box_ltrb": [
+        2,
+        2,
+        441,
+        441
+      ],
+      "sha256": "41871986b72845887dcb2344462e72a6d50b77ecd805af938fce0071439938b5",
+      "label": "Johan / kaffekapitalisten",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/johan.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/johan.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/johan.jpg"
+    },
+    {
+      "key": "johanna-ek",
+      "path": "avatars/oct-2019/johanna-ek.jpg",
+      "sheet": "originals/oct-2019/sheet-13.png",
+      "box_ltrb": [
+        445,
+        2,
+        884,
+        441
+      ],
+      "sha256": "0d6cdc35540387a69b819dfee057b88107cd1042e645c87b53b815998876e00d",
+      "label": "Johanna Ek",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/johanna-ek.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/johanna-ek.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/johanna-ek.jpg"
+    },
+    {
+      "key": "johanna-ekstrom",
+      "path": "avatars/oct-2019/johanna-ekstrom.jpg",
+      "sheet": "originals/oct-2019/sheet-13.png",
+      "box_ltrb": [
+        889,
+        2,
+        1328,
+        441
+      ],
+      "sha256": "10d687714acb7e98b84998bf96004d61fb568e8de02199ff2c055e5f5f1910b0",
+      "label": "Johanna Ekstrom",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/johanna-ekstrom.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/johanna-ekstrom.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/johanna-ekstrom.jpg"
+    },
+    {
+      "key": "johannes-pettersson",
+      "path": "avatars/oct-2019/johannes-pettersson.jpg",
+      "sheet": "originals/oct-2019/sheet-13.png",
+      "box_ltrb": [
+        1332,
+        2,
+        1771,
+        441
+      ],
+      "sha256": "eb1c9f881b386e506d547784607f122841ca2b21e4afecb99a241bd8e69b6a6f",
+      "label": "Johannes Pettersson",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/johannes-pettersson.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/johannes-pettersson.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/johannes-pettersson.jpg"
+    },
+    {
+      "key": "jonas-hellberg",
+      "path": "avatars/oct-2019/jonas-hellberg.jpg",
+      "sheet": "originals/oct-2019/sheet-03.png",
+      "box_ltrb": [
+        445,
+        445,
+        885,
+        885
+      ],
+      "sha256": "aab5ba12e13330e9c9756b962685c000d5c55da5d502df6354751f60dd708cba",
+      "label": "Jonas Hellberg",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/jonas-hellberg.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/jonas-hellberg.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/jonas-hellberg.jpg"
+    },
+    {
+      "key": "jonathan-reeves",
+      "path": "avatars/oct-2019/jonathan-reeves.jpg",
+      "sheet": "originals/oct-2019/sheet-13.png",
+      "box_ltrb": [
+        2,
+        445,
+        441,
+        884
+      ],
+      "sha256": "36501360171a9668f3492239cb7ff97e465248ae146df66e037d0f37a1fecd1b",
+      "label": "Jonathan Reeves",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/jonathan-reeves.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/jonathan-reeves.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/jonathan-reeves.jpg"
+    },
+    {
+      "key": "karin-halvarsson",
+      "path": "avatars/oct-2019/karin-halvarsson.jpg",
+      "sheet": "originals/oct-2019/sheet-13.png",
+      "box_ltrb": [
+        445,
+        445,
+        885,
+        885
+      ],
+      "sha256": "d74d38443ec5a98525138e1b821106b0378e3a76972e2100d9c63eade61b7f22",
+      "label": "Karin Halvarsson",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/karin-halvarsson.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/karin-halvarsson.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/karin-halvarsson.jpg"
+    },
+    {
+      "key": "karin-westberg",
+      "path": "avatars/oct-2019/karin-westberg.jpg",
+      "sheet": "originals/oct-2019/sheet-13.png",
+      "box_ltrb": [
+        889,
+        445,
+        1328,
+        884
+      ],
+      "sha256": "86d62b0f5996fa733613251fc42103bf7ee88ef5c8bcb7ca72a138a74de0da25",
+      "label": "Karin Westberg",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/karin-westberg.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/karin-westberg.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/karin-westberg.jpg"
+    },
+    {
+      "key": "katarzyna-wrobel",
+      "path": "avatars/oct-2019/katarzyna-wrobel.jpg",
+      "sheet": "originals/oct-2019/sheet-26.png",
+      "box_ltrb": [
+        889,
+        2,
+        1327,
+        440
+      ],
+      "sha256": "d82a03d523c7568d724cc8564c5614ee8d95e3fd4b7e41de4a6c220d360b115d",
+      "label": "Katarzyna Wróbel",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/katarzyna-wrobel.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/katarzyna-wrobel.jpg"
+    },
+    {
+      "key": "katherine-reeves",
+      "path": "avatars/oct-2019/katherine-reeves.jpg",
+      "sheet": "originals/oct-2019/sheet-03.png",
+      "box_ltrb": [
+        1333,
+        2,
+        1772,
+        441
+      ],
+      "sha256": "da035a41d8b9717f3354ddcbdb0d9f95480c104aa46d34087a626b57ba147168",
+      "label": "Katherine Reeves",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/katherine-reeves.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/katherine-reeves.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/katherine-reeves.jpg"
+    },
+    {
+      "key": "kian-m",
+      "path": "avatars/oct-2019/kian-m.jpg",
+      "sheet": "originals/oct-2019/sheet-13.png",
+      "box_ltrb": [
+        1332,
+        445,
+        1772,
+        885
+      ],
+      "sha256": "fb54393684fabd5b173dd7f523d63084583852823651ebb8624472c5d7aecd14",
+      "label": "Kian M.",
+      "visibility": "Cavalry members only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/kian-m.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/kian-m.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/kian-m.jpg"
+    },
+    {
+      "key": "kretskort",
+      "path": "avatars/oct-2019/kretskort.jpg",
+      "sheet": "originals/oct-2019/sheet-28.png",
+      "box_ltrb": [
+        1332,
+        2,
+        1771,
+        441
+      ],
+      "sha256": "dfc4b337480a470ea0174b777b1c549a7cf9f19b15457d71892771538faa5840",
+      "label": "kretskort",
+      "visibility": "Existing profile scope only; anonymous non-face account image",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/kretskort.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/kretskort.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/kretskort.jpg"
+    },
+    {
+      "key": "kristoffer-m",
+      "path": "avatars/oct-2019/kristoffer-m.jpg",
+      "sheet": "originals/oct-2019/sheet-14.png",
+      "box_ltrb": [
+        446,
+        2,
+        885,
+        441
+      ],
+      "sha256": "5b8923ccf6313fa43211503a0abd6287eca89b90b2bc393ec959c9c3da7bd9ad",
+      "label": "Kristoffer M",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/kristoffer-m.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/kristoffer-m.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/kristoffer-m.jpg"
+    },
+    {
+      "key": "laleh-s",
+      "path": "avatars/oct-2019/laleh-s.jpg",
+      "sheet": "originals/oct-2019/sheet-14.png",
+      "box_ltrb": [
+        889,
+        2,
+        1328,
+        441
+      ],
+      "sha256": "b6003b9be9224b1a6726430b5fe301fe759dc7ae82ad82f865d109d080739705",
+      "label": "Laleh S.",
+      "visibility": "Cavalry members only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/laleh-s.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/laleh-s.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/laleh-s.jpg"
+    },
+    {
+      "key": "lars",
+      "path": "avatars/oct-2019/lars.jpg",
+      "sheet": "originals/oct-2019/sheet-14.png",
+      "box_ltrb": [
+        1332,
+        2,
+        1771,
+        441
+      ],
+      "sha256": "e37f51daf72d0495995ef8db22a590f1c3ccc34671c7101ee2a444fc10c7fb83",
+      "label": "Lars",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/lars.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/lars.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/lars.jpg"
+    },
+    {
+      "key": "leila-ahmadi",
+      "path": "avatars/oct-2019/leila-ahmadi.jpg",
+      "sheet": "originals/oct-2019/sheet-14.png",
+      "box_ltrb": [
+        2,
+        445,
+        442,
+        885
+      ],
+      "sha256": "78fc6b7ebeb92e44b3113dbc0b88c11e8e07a6375101d033d6a88a15ae987d82",
+      "label": "Leila Ahmadi",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/leila-ahmadi.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/leila-ahmadi.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/leila-ahmadi.jpg"
+    },
+    {
+      "key": "leila-navabi",
+      "path": "avatars/oct-2019/leila-navabi.jpg",
+      "sheet": "originals/oct-2019/sheet-26.png",
+      "box_ltrb": [
+        446,
+        2,
+        884,
+        440
+      ],
+      "sha256": "3c7a5b3692330681772da7d767b6ae14303aba4ea287ec14d6b2054f7f3180dc",
+      "label": "Leila Navabi",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/leila-navabi.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/leila-navabi.jpg"
+    },
+    {
+      "key": "linda-ek",
+      "path": "avatars/oct-2019/linda-ek.jpg",
+      "sheet": "originals/oct-2019/sheet-14.png",
+      "box_ltrb": [
+        446,
+        445,
+        885,
+        884
+      ],
+      "sha256": "9caef73d36e439234ba3d839547d828167523161ed042c4a9fada05406915852",
+      "label": "Linda Ek",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/linda-ek.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/linda-ek.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/linda-ek.jpg"
+    },
+    {
+      "key": "linda-foster",
+      "path": "avatars/oct-2019/linda-foster.jpg",
+      "sheet": "originals/oct-2019/sheet-14.png",
+      "box_ltrb": [
+        889,
+        445,
+        1328,
+        884
+      ],
+      "sha256": "0df05dfcfaaf8b366136ff73ae922defa24a769d212506f3c548c8716821de72",
+      "label": "Linda Foster",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/linda-foster.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/linda-foster.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/linda-foster.jpg"
+    },
+    {
+      "key": "linnea-holm",
+      "path": "avatars/oct-2019/linnea-holm.jpg",
+      "sheet": "originals/oct-2019/sheet-14.png",
+      "box_ltrb": [
+        1332,
+        445,
+        1772,
+        885
+      ],
+      "sha256": "461114103391788ebe76ad31f142d99f068750ebfeaedd3039419ac7a6fe8088",
+      "label": "Linnea Holm",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/linnea-holm.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/linnea-holm.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/linnea-holm.jpg"
+    },
+    {
+      "key": "linus-dahl",
+      "path": "avatars/oct-2019/linus-dahl.jpg",
+      "sheet": "originals/oct-2019/sheet-25.png",
+      "box_ltrb": [
+        1332,
+        446,
+        1771,
+        885
+      ],
+      "sha256": "e2ef01fdb308fc7e7de3fce23332d7ae7f11ac8e323029ed04abc21c5fd31d47",
+      "label": "Linus Dahl",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/linus-dahl.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/linus-dahl.jpg"
+    },
+    {
+      "key": "liv-sundberg",
+      "path": "avatars/oct-2019/liv-sundberg.jpg",
+      "sheet": "originals/oct-2019/sheet-01.png",
+      "box_ltrb": [
+        445,
+        445,
+        885,
+        885
+      ],
+      "sha256": "27d41eed34794ff15f5df7700d690bfe0763f7c47f628858095f444830c26b6d",
+      "label": "Liv Sundberg",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/liv-sundberg.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/liv-sundberg.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/liv-sundberg.jpg"
+    },
+    {
+      "key": "ludvig-petras-son",
+      "path": "avatars/oct-2019/ludvig-petras-son.jpg",
+      "sheet": "originals/oct-2019/sheet-27.png",
+      "box_ltrb": [
+        726,
+        2,
+        1446,
+        722
+      ],
+      "sha256": "3acd8b8ed23181180a58129e01c4f1bf97950aa6c5da0163ecadd67d74124b9b",
+      "label": "Ludvig (Petra Lund’s son)",
+      "visibility": "Private family and dialogue only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/ludvig-petras-son.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/ludvig-petras-son.jpg"
+    },
+    {
+      "key": "mahsa-j",
+      "path": "avatars/oct-2019/mahsa-j.jpg",
+      "sheet": "originals/oct-2019/sheet-15.png",
+      "box_ltrb": [
+        2,
+        2,
+        441,
+        441
+      ],
+      "sha256": "d220efcc3c2805afbab3facd1d9995eb0e325506143ad0d61863181504e1fffb",
+      "label": "Mahsa J.",
+      "visibility": "Cavalry members only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/mahsa-j.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/mahsa-j.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/mahsa-j.jpg"
+    },
+    {
+      "key": "mahsa-rezai",
+      "path": "avatars/oct-2019/mahsa-rezai.jpg",
+      "sheet": "originals/oct-2019/sheet-15.png",
+      "box_ltrb": [
+        446,
+        2,
+        885,
+        441
+      ],
+      "sha256": "f6a6957baba5b5a40f16a878da208c000df25a5299cfde24f150ac95bebebbd7",
+      "label": "Mahsa Rezai",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/mahsa-rezai.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/mahsa-rezai.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/mahsa-rezai.jpg"
+    },
+    {
+      "key": "maja-hedlund",
+      "path": "avatars/oct-2019/maja-hedlund.jpg",
+      "sheet": "originals/oct-2019/sheet-26.png",
+      "box_ltrb": [
+        889,
+        444,
+        1328,
+        883
+      ],
+      "sha256": "fdb7c3a80409888a5b3c78450a095cc2034a21dd5673a27d7bc53eda63d85167",
+      "label": "Maja Hedlund",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/maja-hedlund.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/maja-hedlund.jpg"
+    },
+    {
+      "key": "malin-aberg",
+      "path": "avatars/oct-2019/malin-aberg.jpg",
+      "sheet": "originals/oct-2019/sheet-15.png",
+      "box_ltrb": [
+        889,
+        2,
+        1328,
+        441
+      ],
+      "sha256": "cbab1dda49cecbbfdaaa7b87d44be6c28e623f6f34b9f24ef8d36ef116843a38",
+      "label": "Malin Åberg",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/malin-aberg.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/malin-aberg.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/malin-aberg.jpg"
+    },
+    {
+      "key": "marcus-ek",
+      "path": "avatars/oct-2019/marcus-ek.jpg",
+      "sheet": "originals/oct-2019/sheet-15.png",
+      "box_ltrb": [
+        1332,
+        2,
+        1771,
+        441
+      ],
+      "sha256": "178d906a4089d499fab94511cb09464ae8f627dbf7f2344fa597652c0606b0c9",
+      "label": "Marcus Ek",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/marcus-ek.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/marcus-ek.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/marcus-ek.jpg"
+    },
+    {
+      "key": "marcus-reinhardt",
+      "path": "avatars/oct-2019/marcus-reinhardt.jpg",
+      "sheet": "originals/oct-2019/sheet-15.png",
+      "box_ltrb": [
+        2,
+        445,
+        442,
+        885
+      ],
+      "sha256": "70cec97061b7b526dae69f570e743b6f9dd0c0b9176ffb483bc4131606d87eaf",
+      "label": "Marcus Reinhardt",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/marcus-reinhardt.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/marcus-reinhardt.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/marcus-reinhardt.jpg"
+    },
+    {
+      "key": "marianne-holst",
+      "path": "avatars/oct-2019/marianne-holst.jpg",
+      "sheet": "originals/oct-2019/sheet-15.png",
+      "box_ltrb": [
+        446,
+        445,
+        885,
+        884
+      ],
+      "sha256": "44a614e542ace309c60c2078a08dc451118ef055fa594bc9986c37578874e285",
+      "label": "Marianne Holst",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/marianne-holst.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/marianne-holst.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/marianne-holst.jpg"
+    },
+    {
+      "key": "martin-eriksson",
+      "path": "avatars/oct-2019/martin-eriksson.jpg",
+      "sheet": "originals/oct-2019/sheet-01.png",
+      "box_ltrb": [
+        1332,
+        445,
+        1772,
+        885
+      ],
+      "sha256": "61fde5e25d7fcd3642024a1172c5bf4c30217000da39339f6f504433818ff14d",
+      "label": "Martin Eriksson",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/martin-eriksson.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/martin-eriksson.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/martin-eriksson.jpg"
+    },
+    {
+      "key": "martin-lindqvist",
+      "path": "avatars/oct-2019/martin-lindqvist.jpg",
+      "sheet": "originals/oct-2019/sheet-15.png",
+      "box_ltrb": [
+        889,
+        445,
+        1328,
+        884
+      ],
+      "sha256": "5acf0c18dac71b2ad502b594c09be28fd1904ebc0968dfdf7e603ef2de9cf0b7",
+      "label": "Martin Lindqvist",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/martin-lindqvist.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/martin-lindqvist.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/martin-lindqvist.jpg"
+    },
+    {
+      "key": "maryam-a",
+      "path": "avatars/oct-2019/maryam-a.jpg",
+      "sheet": "originals/oct-2019/sheet-04.png",
+      "box_ltrb": [
+        1332,
+        445,
+        1772,
+        885
+      ],
+      "sha256": "73427c77bbcd1bd1fb49ac3bfc576d679187f66832bc4d4b405f0351449c1134",
+      "label": "Maryam A.",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/maryam-a.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/maryam-a.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/maryam-a.jpg"
+    },
+    {
+      "key": "maryam-akbari",
+      "path": "avatars/oct-2019/maryam-akbari.jpg",
+      "sheet": "originals/oct-2019/sheet-15.png",
+      "box_ltrb": [
+        1332,
+        445,
+        1772,
+        885
+      ],
+      "sha256": "9c4bcc02489674ffb44b9e40ad86d0d7112939c24f26fc127c403a40921322d9",
+      "label": "Maryam Akbari",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/maryam-akbari.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/maryam-akbari.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/maryam-akbari.jpg"
+    },
+    {
+      "key": "marzia",
+      "path": "avatars/oct-2019/marzia.jpg",
+      "sheet": "originals/oct-2019/sheet-16.png",
+      "box_ltrb": [
+        2,
+        2,
+        441,
+        441
+      ],
+      "sha256": "a2f389c9d20d86f879b03cf875ee2c8ac698af62c15666a42447abe305a48655",
+      "label": "Marzia",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/marzia.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/marzia.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/marzia.jpg"
+    },
+    {
+      "key": "matthias-keller",
+      "path": "avatars/oct-2019/matthias-keller.jpg",
+      "sheet": "originals/oct-2019/sheet-03.png",
+      "box_ltrb": [
+        1333,
+        445,
+        1772,
+        884
+      ],
+      "sha256": "7a5583f037d3c5a010fc5eb9d4498832a69edce15a2d47970d2437482b25bc76",
+      "label": "Matthias Keller",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/matthias-keller.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/matthias-keller.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/matthias-keller.jpg"
+    },
+    {
+      "key": "max-tegmark",
+      "path": "avatars/oct-2019/max-tegmark.jpg",
+      "sheet": "originals/oct-2019/sheet-16.png",
+      "box_ltrb": [
+        446,
+        2,
+        885,
+        441
+      ],
+      "sha256": "267ca01a00de2a432737732b68915e3bad38c7e9b41379a3e1403cc5a4c10c29",
+      "label": "Max Tegmark",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/max-tegmark.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/max-tegmark.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/max-tegmark.jpg"
+    },
+    {
+      "key": "meghanxo",
+      "path": "avatars/oct-2019/meghanxo.jpg",
+      "sheet": "originals/oct-2019/sheet-16.png",
+      "box_ltrb": [
+        889,
+        2,
+        1328,
+        441
+      ],
+      "sha256": "77f1d00c9eb32c5e61a630d2032e0d56651d4c3fa006d98bcfca846369705952",
+      "label": "@meghanxo",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/meghanxo.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/meghanxo.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/meghanxo.jpg"
+    },
+    {
+      "key": "mehdi-karimi",
+      "path": "avatars/oct-2019/mehdi-karimi.jpg",
+      "sheet": "originals/oct-2019/sheet-16.png",
+      "box_ltrb": [
+        1332,
+        2,
+        1771,
+        441
+      ],
+      "sha256": "e60390c639f4ccc1b850d120bd1395644a193fe6135fda4be43a18dd0ba7bbb2",
+      "label": "Mehdi Karimi",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/mehdi-karimi.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/mehdi-karimi.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/mehdi-karimi.jpg"
+    },
+    {
+      "key": "mette-brandt",
+      "path": "avatars/oct-2019/mette-brandt.jpg",
+      "sheet": "originals/oct-2019/sheet-16.png",
+      "box_ltrb": [
+        2,
+        445,
+        442,
+        885
+      ],
+      "sha256": "6b72c25c0c2999c6283217ad1855602d262014d6032867168725e83dab28271f",
+      "label": "Mette Brandt",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/mette-brandt.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/mette-brandt.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/mette-brandt.jpg"
+    },
+    {
+      "key": "mht-detective",
+      "path": "avatars/oct-2019/mht-detective.jpg",
+      "sheet": "originals/oct-2019/sheet-16.png",
+      "box_ltrb": [
+        446,
+        445,
+        885,
+        884
+      ],
+      "sha256": "bf64cd1d3dea27422ad65a414ff2d5e761129b01921bbea7fb3905ff24e7e16f",
+      "label": "@mht_detective",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/mht-detective.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/mht-detective.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/mht-detective.jpg"
+    },
+    {
+      "key": "michael-hartley",
+      "path": "avatars/oct-2019/michael-hartley.jpg",
+      "sheet": "originals/oct-2019/sheet-16.png",
+      "box_ltrb": [
+        889,
+        445,
+        1328,
+        884
+      ],
+      "sha256": "1db1e42f8f8d22e70c81c20cf8c88e71d1b28aafb2aee051435ba380a5549d84",
+      "label": "Michael Hartley",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/michael-hartley.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/michael-hartley.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/michael-hartley.jpg"
+    },
+    {
+      "key": "mikael-lundgren",
+      "path": "avatars/oct-2019/mikael-lundgren.jpg",
+      "sheet": "originals/oct-2019/sheet-16.png",
+      "box_ltrb": [
+        1332,
+        445,
+        1772,
+        885
+      ],
+      "sha256": "c3d692e2e543edff16b1a206c7e71337f75f2c0302b7e7bc180b92aed84b503d",
+      "label": "Mikael Lundgren",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/mikael-lundgren.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/mikael-lundgren.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/mikael-lundgren.jpg"
+    },
+    {
+      "key": "mikkel-aasen",
+      "path": "avatars/oct-2019/mikkel-aasen.jpg",
+      "sheet": "originals/oct-2019/sheet-04.png",
+      "box_ltrb": [
+        1332,
+        2,
+        1771,
+        441
+      ],
+      "sha256": "c86ce3105def1cc72b47dd2f572997c9edf7699d13e63a82d6c6316c7c0f4720",
+      "label": "Mikkel Aasen",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/mikkel-aasen.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/mikkel-aasen.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/mikkel-aasen.jpg"
+    },
+    {
+      "key": "mira-j",
+      "path": "avatars/oct-2019/mira-j.jpg",
+      "sheet": "originals/oct-2019/sheet-17.png",
+      "box_ltrb": [
+        2,
+        2,
+        441,
+        441
+      ],
+      "sha256": "af06cf4bf4c921ddf39686269064787093f4137c46e29c2b03d62596e4464bf5",
+      "label": "Mira J",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/mira-j.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/mira-j.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/mira-j.jpg"
+    },
+    {
+      "key": "mira-kovac",
+      "path": "avatars/oct-2019/mira-kovac.jpg",
+      "sheet": "originals/oct-2019/sheet-29.png",
+      "box_ltrb": [
+        2,
+        629,
+        625,
+        1252
+      ],
+      "sha256": "10391270d5cdf9c88055a4093ed98a466ae332f69abf59d40335a5afbf3b8810",
+      "label": "Mira Kovač",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/mira-kovac.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/mira-kovac.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/mira-kovac.jpg"
+    },
+    {
+      "key": "mustafa-khalid",
+      "path": "avatars/oct-2019/mustafa-khalid.jpg",
+      "sheet": "originals/oct-2019/sheet-17.png",
+      "box_ltrb": [
+        446,
+        2,
+        885,
+        441
+      ],
+      "sha256": "58ec084ffea13aa828ea964ea422e300ddcee8de5de8a1f2d61740dc11b1c7a8",
+      "label": "Mustafa Khalid",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/mustafa-khalid.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/mustafa-khalid.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/mustafa-khalid.jpg"
+    },
+    {
+      "key": "nasrin-karimi",
+      "path": "avatars/oct-2019/nasrin-karimi.jpg",
+      "sheet": "originals/oct-2019/sheet-17.png",
+      "box_ltrb": [
+        889,
+        2,
+        1328,
+        441
+      ],
+      "sha256": "d37eba532570ededc864ce0ec44399d5921d73ff600fb87f9e88b4d3e8358bb1",
+      "label": "Nasrin Karimi",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/nasrin-karimi.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/nasrin-karimi.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/nasrin-karimi.jpg"
+    },
+    {
+      "key": "nathan-brooks",
+      "path": "avatars/oct-2019/nathan-brooks.jpg",
+      "sheet": "originals/oct-2019/sheet-04.png",
+      "box_ltrb": [
+        889,
+        2,
+        1328,
+        441
+      ],
+      "sha256": "5b5d2bb40469ed56bcbde95d2a6ed06a05442f6f1cc077aa3dac4d4fdeebc069",
+      "label": "Nathan Brooks",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/nathan-brooks.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/nathan-brooks.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/nathan-brooks.jpg"
+    },
+    {
+      "key": "navid-rahmani",
+      "path": "avatars/oct-2019/navid-rahmani.jpg",
+      "sheet": "originals/oct-2019/sheet-17.png",
+      "box_ltrb": [
+        1333,
+        2,
+        1772,
+        441
+      ],
+      "sha256": "f42ea13340efe75c6a6ca6881548fe36d26dead70b3985f1390b2f05744e448d",
+      "label": "Navid Rahmani",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/navid-rahmani.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/navid-rahmani.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/navid-rahmani.jpg"
+    },
+    {
+      "key": "neda-k",
+      "path": "avatars/oct-2019/neda-k.jpg",
+      "sheet": "originals/oct-2019/sheet-17.png",
+      "box_ltrb": [
+        2,
+        445,
+        442,
+        885
+      ],
+      "sha256": "11a53f033c919e2afb55bcb2ae8bf8084ed9df2c38c68fb9626f1da66ca8f83e",
+      "label": "Neda K.",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/neda-k.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/neda-k.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/neda-k.jpg"
+    },
+    {
+      "key": "negar-a",
+      "path": "avatars/oct-2019/negar-a.jpg",
+      "sheet": "originals/oct-2019/sheet-17.png",
+      "box_ltrb": [
+        446,
+        445,
+        885,
+        884
+      ],
+      "sha256": "1df65d29bac5bf984d6d1d9619c13690d024baa36e226d6c9a8e597d1c5f63a7",
+      "label": "Negar A.",
+      "visibility": "Cavalry members only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/negar-a.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/negar-a.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/negar-a.jpg"
+    },
+    {
+      "key": "nick-bostrom",
+      "path": "avatars/oct-2019/nick-bostrom.jpg",
+      "sheet": "originals/oct-2019/sheet-28.png",
+      "box_ltrb": [
+        2,
+        2,
+        441,
+        441
+      ],
+      "sha256": "4b3bbe84e834e465f0286ab0e8ab5f5baec2da088d563c43123ed7bbc6dce0e7",
+      "label": "Nick Bostrom",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/nick-bostrom.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/nick-bostrom.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/nick-bostrom.jpg",
+      "additional_identity_source": "https://commons.wikimedia.org/wiki/File:Nick_Bostrom.jpg"
+    },
+    {
+      "key": "niloofar-haidari",
+      "path": "avatars/oct-2019/niloofar-haidari.jpg",
+      "sheet": "originals/oct-2019/sheet-01.png",
+      "box_ltrb": [
+        889,
+        2,
+        1328,
+        441
+      ],
+      "sha256": "e11bac1e15383cd28884b9fbb4786b715bddbcc3214bd4d45c15db9726c23adc",
+      "label": "Niloofar Haidari",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/niloofar-haidari.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/niloofar-haidari.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/niloofar-haidari.jpg"
+    },
+    {
+      "key": "noah-lind",
+      "path": "avatars/oct-2019/noah-lind.jpg",
+      "sheet": "originals/oct-2019/sheet-17.png",
+      "box_ltrb": [
+        1333,
+        445,
+        1772,
+        884
+      ],
+      "sha256": "66d08f46f4e6a9e731fbc57b75bf8f86f9682431ea27faa6d4e2bd928d3f6ab1",
+      "label": "Noah Lind",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/noah-lind.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/noah-lind.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/noah-lind.jpg"
+    },
+    {
+      "key": "nordicstrings92",
+      "path": "avatars/oct-2019/nordicstrings92.jpg",
+      "sheet": "originals/oct-2019/sheet-28.png",
+      "box_ltrb": [
+        2,
+        445,
+        442,
+        885
+      ],
+      "sha256": "f4ab2ffabe678961faf7164ffae14f0e7572c5e520539eb4e5103b0c29767760",
+      "label": "nordicstrings92",
+      "visibility": "Existing profile scope only; anonymous non-face account image",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/nordicstrings92.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/nordicstrings92.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/nordicstrings92.jpg"
+    },
+    {
+      "key": "olivia-price",
+      "path": "avatars/oct-2019/olivia-price.jpg",
+      "sheet": "originals/oct-2019/sheet-18.png",
+      "box_ltrb": [
+        446,
+        2,
+        885,
+        441
+      ],
+      "sha256": "a0673678479d5bbb667e712e5cb6d816740dced820fbfe654a8fabff1f93e02a",
+      "label": "Olivia Price",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/olivia-price.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/olivia-price.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/olivia-price.jpg"
+    },
+    {
+      "key": "oskar-blomqvist",
+      "path": "avatars/oct-2019/oskar-blomqvist.jpg",
+      "sheet": "originals/oct-2019/sheet-18.png",
+      "box_ltrb": [
+        889,
+        2,
+        1328,
+        441
+      ],
+      "sha256": "9bc3e63b0b39ff6606d625df2586eb1b7351315d8374e2c6160492cd20b0229d",
+      "label": "Oskar Blomqvist",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/oskar-blomqvist.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/oskar-blomqvist.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/oskar-blomqvist.jpg"
+    },
+    {
+      "key": "oskar-nilsson",
+      "path": "avatars/oct-2019/oskar-nilsson.jpg",
+      "sheet": "originals/oct-2019/sheet-18.png",
+      "box_ltrb": [
+        1332,
+        2,
+        1771,
+        441
+      ],
+      "sha256": "1e7c0e2962cb6a93c5a8c0ba86f7e0f482b3a5cd0ad18397c24b814cd2b9634d",
+      "label": "Oskar Nilsson",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/oskar-nilsson.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/oskar-nilsson.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/oskar-nilsson.jpg"
+    },
+    {
+      "key": "parisa-mehrabi",
+      "path": "avatars/oct-2019/parisa-mehrabi.jpg",
+      "sheet": "originals/oct-2019/sheet-18.png",
+      "box_ltrb": [
+        2,
+        445,
+        442,
+        885
+      ],
+      "sha256": "8c68fab6ee255b7a6994ad593eecc9182a5e03051d978af6b11bf5fbc9b69559",
+      "label": "Parisa Mehrabi",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/parisa-mehrabi.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/parisa-mehrabi.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/parisa-mehrabi.jpg"
+    },
+    {
+      "key": "patrik-lindholm",
+      "path": "avatars/oct-2019/patrik-lindholm.jpg",
+      "sheet": "originals/oct-2019/sheet-18.png",
+      "box_ltrb": [
+        446,
+        445,
+        885,
+        884
+      ],
+      "sha256": "f27dfa243c9cae745909314e8566c5a3121990728efe709de2cf8773132d4d41",
+      "label": "Patrik Lindholm",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/patrik-lindholm.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/patrik-lindholm.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/patrik-lindholm.jpg"
+    },
+    {
+      "key": "peter-l",
+      "path": "avatars/oct-2019/peter-l.jpg",
+      "sheet": "originals/oct-2019/sheet-18.png",
+      "box_ltrb": [
+        889,
+        445,
+        1328,
+        884
+      ],
+      "sha256": "2e085f2d551d950f5b685c46668fd9c4a8af898cbf3e3edbfe5d1b7ea2ad7ff1",
+      "label": "Peter L.",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/peter-l.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/peter-l.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/peter-l.jpg"
+    },
+    {
+      "key": "petra-eklund",
+      "path": "avatars/oct-2019/petra-eklund.jpg",
+      "sheet": "originals/oct-2019/sheet-29.png",
+      "box_ltrb": [
+        629,
+        2,
+        1252,
+        625
+      ],
+      "sha256": "3790eccf4a9a0bbfdcf0a54519550bbaf6d8d0b32db07e6019bf029b710e3215",
+      "label": "Petra Eklund",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/petra-eklund.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/petra-eklund.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/petra-eklund.jpg"
+    },
+    {
+      "key": "petra-lund",
+      "path": "avatars/oct-2019/petra-lund.jpg",
+      "sheet": "originals/oct-2019/sheet-04.png",
+      "box_ltrb": [
+        889,
+        445,
+        1328,
+        884
+      ],
+      "sha256": "f399b00d22827d3a9de41eec0e79a336b53204df94d0777081b069add6fb8e25",
+      "label": "Petra Lund",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/petra-lund.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/petra-lund.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/petra-lund.jpg"
+    },
+    {
+      "key": "pouya-r",
+      "path": "avatars/oct-2019/pouya-r.jpg",
+      "sheet": "originals/oct-2019/sheet-19.png",
+      "box_ltrb": [
+        2,
+        2,
+        441,
+        441
+      ],
+      "sha256": "2c67f69f0e854a0773ac1963816be9dffa070f67f8c0be058b734a4a4823e1b8",
+      "label": "Pouya R.",
+      "visibility": "Cavalry members only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/pouya-r.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/pouya-r.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/pouya-r.jpg"
+    },
+    {
+      "key": "priya-kapoor",
+      "path": "avatars/oct-2019/priya-kapoor.jpg",
+      "sheet": "originals/oct-2019/sheet-19.png",
+      "box_ltrb": [
+        446,
+        2,
+        885,
+        441
+      ],
+      "sha256": "63c0001239c46cbe0312b7a72e6d8d3b42b7c53a0a032c535d5e37da086f9bf6",
+      "label": "Priya Kapoor",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/priya-kapoor.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/priya-kapoor.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/priya-kapoor.jpg"
+    },
+    {
+      "key": "qurban-ali-rahimi",
+      "path": "avatars/oct-2019/qurban-ali-rahimi.jpg",
+      "sheet": "originals/oct-2019/sheet-19.png",
+      "box_ltrb": [
+        889,
+        2,
+        1328,
+        441
+      ],
+      "sha256": "ffb18b6c58a8e412aaf7f22af422f6e0666c766d9c978b94ea8072f2050963ca",
+      "label": "Qurban Ali Rahimi",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/qurban-ali-rahimi.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/qurban-ali-rahimi.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/qurban-ali-rahimi.jpg"
+    },
+    {
+      "key": "rachel-bennett",
+      "path": "avatars/oct-2019/rachel-bennett.jpg",
+      "sheet": "originals/oct-2019/sheet-19.png",
+      "box_ltrb": [
+        1332,
+        2,
+        1771,
+        441
+      ],
+      "sha256": "73442aafb345fb87872ccfc86208df108071e858893692060b7ced23d0f53ff4",
+      "label": "Rachel Bennett",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/rachel-bennett.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/rachel-bennett.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/rachel-bennett.jpg"
+    },
+    {
+      "key": "rachel-foster",
+      "path": "avatars/oct-2019/rachel-foster.jpg",
+      "sheet": "originals/oct-2019/sheet-02.png",
+      "box_ltrb": [
+        1332,
+        446,
+        1771,
+        885
+      ],
+      "sha256": "2802f92b8e21a65437cb2b56419f707afaa0ab6402110fd4167cb956546fc0b0",
+      "label": "Rachel Foster",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/rachel-foster.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/rachel-foster.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/rachel-foster.jpg"
+    },
+    {
+      "key": "ramin-f",
+      "path": "avatars/oct-2019/ramin-f.jpg",
+      "sheet": "originals/oct-2019/sheet-19.png",
+      "box_ltrb": [
+        2,
+        445,
+        442,
+        885
+      ],
+      "sha256": "47dc9d4d7c91982dabe6e4646851dd16b1b05b8d8605d67cc7af616d1f24195c",
+      "label": "Ramin F.",
+      "visibility": "Cavalry members only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/ramin-f.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/ramin-f.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/ramin-f.jpg"
+    },
+    {
+      "key": "rasmus-holmberg",
+      "path": "avatars/oct-2019/rasmus-holmberg.jpg",
+      "sheet": "originals/oct-2019/sheet-19.png",
+      "box_ltrb": [
+        446,
+        445,
+        885,
+        884
+      ],
+      "sha256": "26f264cbd429209a72855df9a084e651b3f6914a0935f7e227cfc99997880f5e",
+      "label": "Rasmus Holmberg",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/rasmus-holmberg.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/rasmus-holmberg.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/rasmus-holmberg.jpg"
+    },
+    {
+      "key": "ravi-menon",
+      "path": "avatars/oct-2019/ravi-menon.jpg",
+      "sheet": "originals/oct-2019/sheet-19.png",
+      "box_ltrb": [
+        889,
+        445,
+        1328,
+        884
+      ],
+      "sha256": "5b308d90714923b8defc0dfc21b0dfc76655511103795e4bf6d9c94a3154736c",
+      "label": "Ravi Menon",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/ravi-menon.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/ravi-menon.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/ravi-menon.jpg"
+    },
+    {
+      "key": "rebecca-collins",
+      "path": "avatars/oct-2019/rebecca-collins.jpg",
+      "sheet": "originals/oct-2019/sheet-19.png",
+      "box_ltrb": [
+        1332,
+        445,
+        1772,
+        885
+      ],
+      "sha256": "c11bf3178195c4f02954d39d0bee68880b6e71ce841f56daba1408058b4621aa",
+      "label": "Rebecca Collins",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/rebecca-collins.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/rebecca-collins.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/rebecca-collins.jpg"
+    },
+    {
+      "key": "rebecca-sandell",
+      "path": "avatars/oct-2019/rebecca-sandell.jpg",
+      "sheet": "originals/oct-2019/sheet-29.png",
+      "box_ltrb": [
+        629,
+        629,
+        1252,
+        1252
+      ],
+      "sha256": "eab7d597547e9a1adcedc308e4963b522c73fbcd9a73d153c0e937103c394f30",
+      "label": "Rebecca Sandell",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/rebecca-sandell.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/rebecca-sandell.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/rebecca-sandell.jpg"
+    },
+    {
+      "key": "reza-bakhshi",
+      "path": "avatars/oct-2019/reza-bakhshi.jpg",
+      "sheet": "originals/oct-2019/sheet-20.png",
+      "box_ltrb": [
+        445,
+        2,
+        884,
+        441
+      ],
+      "sha256": "c72d0a5fb133623669593ad16b99e7ca81ba55b734f7fd9d8e3c4ef688ef6dfc",
+      "label": "Reza Bakhshi",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/reza-bakhshi.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/reza-bakhshi.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/reza-bakhshi.jpg"
+    },
+    {
+      "key": "richard-ashford",
+      "path": "avatars/oct-2019/richard-ashford.jpg",
+      "sheet": "originals/oct-2019/sheet-20.png",
+      "box_ltrb": [
+        889,
+        2,
+        1328,
+        441
+      ],
+      "sha256": "2482176059de1ca4aa0a7680a961d5817c3d16baff99c2b7571610cd38efa6de",
+      "label": "Richard Ashford",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/richard-ashford.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/richard-ashford.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/richard-ashford.jpg"
+    },
+    {
+      "key": "robban-79",
+      "path": "avatars/oct-2019/robban-79.jpg",
+      "sheet": "originals/oct-2019/sheet-20.png",
+      "box_ltrb": [
+        1332,
+        2,
+        1771,
+        441
+      ],
+      "sha256": "bad7c53f4421aa498411191436ab31b333e1e77caa092c63377830ad4c1f2cea",
+      "label": "Robban 79",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/robban-79.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/robban-79.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/robban-79.jpg"
+    },
+    {
+      "key": "robin-karlsson",
+      "path": "avatars/oct-2019/robin-karlsson.jpg",
+      "sheet": "originals/oct-2019/sheet-20.png",
+      "box_ltrb": [
+        2,
+        445,
+        441,
+        884
+      ],
+      "sha256": "633840d51c84560fa7a7caa3e5a1cf2319b329b02a4b440568fa69d294eee38d",
+      "label": "Robin Karlsson",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/robin-karlsson.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/robin-karlsson.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/robin-karlsson.jpg"
+    },
+    {
+      "key": "rohan",
+      "path": "avatars/oct-2019/rohan.jpg",
+      "sheet": "originals/oct-2019/sheet-20.png",
+      "box_ltrb": [
+        445,
+        445,
+        885,
+        885
+      ],
+      "sha256": "f21f810c7bb249f7d793945fe5182525a897cf07583e980a469b157a8b6737e9",
+      "label": "Rohan Mehta (Rohan)",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/rohan.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/rohan.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/rohan.jpg"
+    },
+    {
+      "key": "rolf-berglund",
+      "path": "avatars/oct-2019/rolf-berglund.jpg",
+      "sheet": "originals/oct-2019/sheet-20.png",
+      "box_ltrb": [
+        889,
+        445,
+        1328,
+        884
+      ],
+      "sha256": "7fc052246b9a1aab3a69b3f8a81288d4e555eacb69b56bcefbe5bfcbc5354988",
+      "label": "Rolf Berglund",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/rolf-berglund.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/rolf-berglund.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/rolf-berglund.jpg"
+    },
+    {
+      "key": "ronja",
+      "path": "avatars/oct-2019/ronja.jpg",
+      "sheet": "originals/oct-2019/sheet-25.png",
+      "box_ltrb": [
+        889,
+        446,
+        1328,
+        885
+      ],
+      "sha256": "1e16c6a6ff8f76b7abe5443408136483ec8a2161cc599b283fe884685883fbac",
+      "label": "Ronja",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/ronja.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/ronja.jpg"
+    },
+    {
+      "key": "ryan-callahan",
+      "path": "avatars/oct-2019/ryan-callahan.jpg",
+      "sheet": "originals/oct-2019/sheet-20.png",
+      "box_ltrb": [
+        1332,
+        445,
+        1772,
+        885
+      ],
+      "sha256": "43ae0ba23db825f11198e1b647a3e4b22e1e6f0fb48b6f315a8438efb2cc4c18",
+      "label": "Ryan Callahan",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/ryan-callahan.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/ryan-callahan.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/ryan-callahan.jpg"
+    },
+    {
+      "key": "samira-ahmadi",
+      "path": "avatars/oct-2019/samira-ahmadi.jpg",
+      "sheet": "originals/oct-2019/sheet-02.png",
+      "box_ltrb": [
+        889,
+        2,
+        1328,
+        441
+      ],
+      "sha256": "2a51c229f1656f9972c801d0c938542fe2e90849aef41a00f4d3bde51518ee61",
+      "label": "Samira Ahmadi",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/samira-ahmadi.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/samira-ahmadi.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/samira-ahmadi.jpg"
+    },
+    {
+      "key": "samira-nouri",
+      "path": "avatars/oct-2019/samira-nouri.jpg",
+      "sheet": "originals/oct-2019/sheet-21.png",
+      "box_ltrb": [
+        2,
+        2,
+        441,
+        441
+      ],
+      "sha256": "596c73bae2e17f70c3d4a53820b6e9c9e9b75307ae715db7f7ea07cb76ea466a",
+      "label": "Samira Nouri",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/samira-nouri.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/samira-nouri.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/samira-nouri.jpg"
+    },
+    {
+      "key": "sangemasha94",
+      "path": "avatars/oct-2019/sangemasha94.jpg",
+      "sheet": "originals/oct-2019/sheet-28.png",
+      "box_ltrb": [
+        446,
+        445,
+        885,
+        884
+      ],
+      "sha256": "36ac3bd86ae68407cf833c98676127821ba8e30093a86304c778f9e17d89aac6",
+      "label": "sangemasha94",
+      "visibility": "Existing profile scope only; anonymous non-face account image",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/sangemasha94.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/sangemasha94.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/sangemasha94.jpg"
+    },
+    {
+      "key": "sara-mattsson",
+      "path": "avatars/oct-2019/sara-mattsson.jpg",
+      "sheet": "originals/oct-2019/sheet-21.png",
+      "box_ltrb": [
+        889,
+        2,
+        1328,
+        441
+      ],
+      "sha256": "5ceea80b9e3df6c847a07e694470673821d7e2d32d3b0b67eb27b8326a841671",
+      "label": "Sara Mattsson",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/sara-mattsson.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/sara-mattsson.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/sara-mattsson.jpg"
+    },
+    {
+      "key": "sara-tehrani",
+      "path": "avatars/oct-2019/sara-tehrani.jpg",
+      "sheet": "originals/oct-2019/sheet-21.png",
+      "box_ltrb": [
+        1332,
+        2,
+        1771,
+        441
+      ],
+      "sha256": "6b13f6dfab433adb60b98fb67c1ad276459004259d2e82fcfeb725aa02975a40",
+      "label": "Sara Tehrani",
+      "visibility": "Cavalry members only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/sara-tehrani.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/sara-tehrani.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/sara-tehrani.jpg"
+    },
+    {
+      "key": "sarah-mckenzie",
+      "path": "avatars/oct-2019/sarah-mckenzie.jpg",
+      "sheet": "originals/oct-2019/sheet-21.png",
+      "box_ltrb": [
+        2,
+        445,
+        441,
+        884
+      ],
+      "sha256": "9b1c2f1dad0dad099d479c20acc2902512044d63e20d9a9128efa2d6556e2180",
+      "label": "Sarah Mckenzie",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/sarah-mckenzie.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/sarah-mckenzie.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/sarah-mckenzie.jpg"
+    },
+    {
+      "key": "sarah-mitchell",
+      "path": "avatars/oct-2019/sarah-mitchell.jpg",
+      "sheet": "originals/oct-2019/sheet-21.png",
+      "box_ltrb": [
+        445,
+        445,
+        885,
+        885
+      ],
+      "sha256": "81f33f37b3773b026cecc7e315eb19f61eef3178c4d987a1175c2278f78cfdc8",
+      "label": "Sarah Mitchell",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/sarah-mitchell.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/sarah-mitchell.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/sarah-mitchell.jpg"
+    },
+    {
+      "key": "sayed-ali-rahimi",
+      "path": "avatars/oct-2019/sayed-ali-rahimi.jpg",
+      "sheet": "originals/oct-2019/sheet-21.png",
+      "box_ltrb": [
+        889,
+        445,
+        1328,
+        884
+      ],
+      "sha256": "4a2329fc284ab8878712dbe69a2a5475be9319ea0fe7522e58d7c8315917a076",
+      "label": "Sayed Ali Rahimi",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/sayed-ali-rahimi.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/sayed-ali-rahimi.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/sayed-ali-rahimi.jpg"
+    },
+    {
+      "key": "sebastian-lind",
+      "path": "avatars/oct-2019/sebastian-lind.jpg",
+      "sheet": "originals/oct-2019/sheet-01.png",
+      "box_ltrb": [
+        445,
+        2,
+        884,
+        441
+      ],
+      "sha256": "c6e7fba1675658da4ff4b3c0c4bdc83a7eeb9deadde902d95d6d77dd4bbf1060",
+      "label": "Sebastian Lind",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/sebastian-lind.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/sebastian-lind.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/sebastian-lind.jpg"
+    },
+    {
+      "key": "shabnam-karimi",
+      "path": "avatars/oct-2019/shabnam-karimi.jpg",
+      "sheet": "originals/oct-2019/sheet-21.png",
+      "box_ltrb": [
+        1332,
+        445,
+        1772,
+        885
+      ],
+      "sha256": "fe969e41dfc3d1d10962b7c35c98a685f4f0ea460021b46902d500118e2aebac",
+      "label": "Shabnam Karimi",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/shabnam-karimi.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/shabnam-karimi.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/shabnam-karimi.jpg"
+    },
+    {
+      "key": "shahnaz-noor-fashion",
+      "path": "avatars/oct-2019/shahnaz-noor-fashion.jpg",
+      "sheet": "originals/oct-2019/sheet-22.png",
+      "box_ltrb": [
+        2,
+        2,
+        442,
+        442
+      ],
+      "sha256": "6a12709aa2df68756baf356db4dc7602a249c4503d1acd9c0d2714aa474612ae",
+      "label": "Shahnaz (Noor Fashion)",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/shahnaz-noor-fashion.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/shahnaz-noor-fashion.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/shahnaz-noor-fashion.jpg"
+    },
+    {
+      "key": "shirin-azadi",
+      "path": "avatars/oct-2019/shirin-azadi.jpg",
+      "sheet": "originals/oct-2019/sheet-22.png",
+      "box_ltrb": [
+        446,
+        2,
+        885,
+        441
+      ],
+      "sha256": "147f0468daae58c62477f9d6033de0900b07af2d34e2eea5f9c6c9b263e78f92",
+      "label": "Shirin Azadi",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/shirin-azadi.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/shirin-azadi.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/shirin-azadi.jpg"
+    },
+    {
+      "key": "shirin-n",
+      "path": "avatars/oct-2019/shirin-n.jpg",
+      "sheet": "originals/oct-2019/sheet-22.png",
+      "box_ltrb": [
+        889,
+        2,
+        1329,
+        442
+      ],
+      "sha256": "62ea8c6f480613c82733cb7ba33e5c66e661231daf1b8847ad5f773a20b98baf",
+      "label": "Shirin N.",
+      "visibility": "Cavalry members only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/shirin-n.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/shirin-n.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/shirin-n.jpg"
+    },
+    {
+      "key": "siffernisse",
+      "path": "avatars/oct-2019/siffernisse.jpg",
+      "sheet": "originals/oct-2019/sheet-28.png",
+      "box_ltrb": [
+        889,
+        445,
+        1328,
+        884
+      ],
+      "sha256": "a8770e6ef799045f54e59a104f8aae71b25b9e0b02097406f0991f04f36df7de",
+      "label": "siffernisse",
+      "visibility": "Existing profile scope only; anonymous non-face account image",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/siffernisse.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/siffernisse.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/siffernisse.jpg"
+    },
+    {
+      "key": "simon-berglund",
+      "path": "avatars/oct-2019/simon-berglund.jpg",
+      "sheet": "originals/oct-2019/sheet-22.png",
+      "box_ltrb": [
+        2,
+        446,
+        441,
+        885
+      ],
+      "sha256": "20ee1e2cf70a5a5dd4d3bce860b2b9ee7430c19eeb83f6f7dd13a108cf8e2966",
+      "label": "Simon Berglund",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/simon-berglund.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/simon-berglund.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/simon-berglund.jpg"
+    },
+    {
+      "key": "sofia-berg",
+      "path": "avatars/oct-2019/sofia-berg.jpg",
+      "sheet": "originals/oct-2019/sheet-22.png",
+      "box_ltrb": [
+        446,
+        446,
+        885,
+        885
+      ],
+      "sha256": "998963624db6c7e869a4249b0c565ed3422ca2455d5cad82c9668b4feeefc5d8",
+      "label": "Sofia Berg",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/sofia-berg.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/sofia-berg.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/sofia-berg.jpg"
+    },
+    {
+      "key": "sofia-berglund",
+      "path": "avatars/oct-2019/sofia-berglund.jpg",
+      "sheet": "originals/oct-2019/sheet-22.png",
+      "box_ltrb": [
+        889,
+        446,
+        1328,
+        885
+      ],
+      "sha256": "92d74d7f7e518f6e1ffa152dfb20bf6814459fc97fe2e67837887b812827e643",
+      "label": "Sofia Berglund",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/sofia-berglund.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/sofia-berglund.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/sofia-berglund.jpg"
+    },
+    {
+      "key": "sofia-bergstrom",
+      "path": "avatars/oct-2019/sofia-bergstrom.jpg",
+      "sheet": "originals/oct-2019/sheet-22.png",
+      "box_ltrb": [
+        1333,
+        446,
+        1772,
+        885
+      ],
+      "sha256": "c9b68ef59055b2e5fd795dbac55a1b29ee3b85062f0240040a4401f14b5d51e0",
+      "label": "Sofia Bergström",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/sofia-bergstrom.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/sofia-bergstrom.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/sofia-bergstrom.jpg"
+    },
+    {
+      "key": "sofia-lind",
+      "path": "avatars/oct-2019/sofia-lind.jpg",
+      "sheet": "originals/oct-2019/sheet-23.png",
+      "box_ltrb": [
+        2,
+        2,
+        442,
+        442
+      ],
+      "sha256": "cc508db461b4ca6628d39112df8c4c7eee96a610fcc1400dfb56ddb6c77a2542",
+      "label": "Sofia Lind",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/sofia-lind.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/sofia-lind.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/sofia-lind.jpg"
+    },
+    {
+      "key": "sofia-lindstrom",
+      "path": "avatars/oct-2019/sofia-lindstrom.jpg",
+      "sheet": "originals/oct-2019/sheet-23.png",
+      "box_ltrb": [
+        446,
+        2,
+        885,
+        441
+      ],
+      "sha256": "ce66a704cdf033acf0bd10281238f343687bee86bc935525efaffc1449cdc3a0",
+      "label": "Sofia Lindström",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/sofia-lindstrom.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/sofia-lindstrom.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/sofia-lindstrom.jpg"
+    },
+    {
+      "key": "sofia-mahmoudi",
+      "path": "avatars/oct-2019/sofia-mahmoudi.jpg",
+      "sheet": "originals/oct-2019/sheet-23.png",
+      "box_ltrb": [
+        889,
+        2,
+        1328,
+        441
+      ],
+      "sha256": "8f4f851b057aa6d83ca860b268f75d0ca5c19e3b92fd5f76713bf2392359ba2c",
+      "label": "Sofia Mahmoudi",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/sofia-mahmoudi.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/sofia-mahmoudi.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/sofia-mahmoudi.jpg"
+    },
+    {
+      "key": "sofia-o",
+      "path": "avatars/oct-2019/sofia-o.jpg",
+      "sheet": "originals/oct-2019/sheet-23.png",
+      "box_ltrb": [
+        1332,
+        2,
+        1772,
+        442
+      ],
+      "sha256": "2173f8855cf347a157dff77943ba57a35084a463884343ef7775566bc87a4adc",
+      "label": "Sofia Ö",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/sofia-o.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/sofia-o.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/sofia-o.jpg"
+    },
+    {
+      "key": "sofie-ahl",
+      "path": "avatars/oct-2019/sofie-ahl.jpg",
+      "sheet": "originals/oct-2019/sheet-23.png",
+      "box_ltrb": [
+        2,
+        446,
+        441,
+        885
+      ],
+      "sha256": "30f9f241ab8aa11e244e1f21ca89718ee02472a8b91b373e51560d2f9c094ce6",
+      "label": "Sofie Ahl",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/sofie-ahl.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/sofie-ahl.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/sofie-ahl.jpg"
+    },
+    {
+      "key": "sophie-van-den-berg",
+      "path": "avatars/oct-2019/sophie-van-den-berg.jpg",
+      "sheet": "originals/oct-2019/sheet-23.png",
+      "box_ltrb": [
+        446,
+        446,
+        885,
+        885
+      ],
+      "sha256": "33af65f679e2b9d9cfb4445c00a561cf8b2d4792a748247aa9b66aca9ef110d9",
+      "label": "Sophie Van den Berg",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/sophie-van-den-berg.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/sophie-van-den-berg.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/sophie-van-den-berg.jpg"
+    },
+    {
+      "key": "svensk4ever",
+      "path": "avatars/oct-2019/svensk4ever.jpg",
+      "sheet": "originals/oct-2019/sheet-23.png",
+      "box_ltrb": [
+        889,
+        446,
+        1328,
+        885
+      ],
+      "sha256": "ad3345fb4f9125610acd90900490f436578cee850f143bad54b6e7c88c4861e5",
+      "label": "Svensk4ever",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/svensk4ever.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/svensk4ever.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/svensk4ever.jpg"
+    },
+    {
+      "key": "teodor-nyquist",
+      "path": "avatars/oct-2019/teodor-nyquist.jpg",
+      "sheet": "originals/oct-2019/sheet-26.png",
+      "box_ltrb": [
+        445,
+        444,
+        885,
+        884
+      ],
+      "sha256": "f127d8ecd347683b67174f25ab938a8d95e5c234596752ad3104916ef3705036",
+      "label": "Teodor Nyquist",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/teodor-nyquist.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/teodor-nyquist.jpg"
+    },
+    {
+      "key": "thomas-hargreaves",
+      "path": "avatars/oct-2019/thomas-hargreaves.jpg",
+      "sheet": "originals/oct-2019/sheet-04.png",
+      "box_ltrb": [
+        445,
+        2,
+        884,
+        441
+      ],
+      "sha256": "940f3f60e48d83d5b198263f8d8842d5e4b8a7a6d58bf2218c95c13f6a2e719c",
+      "label": "Thomas Hargreaves",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/thomas-hargreaves.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/thomas-hargreaves.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/thomas-hargreaves.jpg"
+    },
+    {
+      "key": "thomas-reid",
+      "path": "avatars/oct-2019/thomas-reid.jpg",
+      "sheet": "originals/oct-2019/sheet-23.png",
+      "box_ltrb": [
+        1332,
+        446,
+        1771,
+        885
+      ],
+      "sha256": "fabc9fc11906e0c650f793eba71baf0c0aabc29d5c8067feab2959660406f399",
+      "label": "Thomas Reid",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/thomas-reid.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/thomas-reid.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/thomas-reid.jpg"
+    },
+    {
+      "key": "tomas-iriarte",
+      "path": "avatars/oct-2019/tomas-iriarte.jpg",
+      "sheet": "originals/oct-2019/sheet-26.png",
+      "box_ltrb": [
+        1333,
+        2,
+        1771,
+        440
+      ],
+      "sha256": "753f809fa5485aee9650f2e25e4c3b777fa407180b20a860f3e91c89d05eddc9",
+      "label": "Tomás Iriarte",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/tomas-iriarte.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/tomas-iriarte.jpg"
+    },
+    {
+      "key": "tomasz-brzeski",
+      "path": "avatars/oct-2019/tomasz-brzeski.jpg",
+      "sheet": "originals/oct-2019/sheet-25.png",
+      "box_ltrb": [
+        2,
+        446,
+        441,
+        885
+      ],
+      "sha256": "31ad81417fe95c32a80bc6e72e8a97705175046f54381fd7411d23a38aa89eab",
+      "label": "Tomasz Brzeski",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/tomasz-brzeski.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/tomasz-brzeski.jpg"
+    },
+    {
+      "key": "tomasz-wisniewski",
+      "path": "avatars/oct-2019/tomasz-wisniewski.jpg",
+      "sheet": "originals/oct-2019/sheet-24.png",
+      "box_ltrb": [
+        2,
+        2,
+        442,
+        442
+      ],
+      "sha256": "bee2c93a3d26320635f9f0c2939ac4f66caf19ab0055e593a4eb57204dd3ecd8",
+      "label": "Tomasz Wiśniewski",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/tomasz-wisniewski.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/tomasz-wisniewski.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/tomasz-wisniewski.jpg"
+    },
+    {
+      "key": "tommy-nordgren",
+      "path": "avatars/oct-2019/tommy-nordgren.jpg",
+      "sheet": "originals/oct-2019/sheet-24.png",
+      "box_ltrb": [
+        446,
+        2,
+        885,
+        441
+      ],
+      "sha256": "6bb071052de5cb871f0e023c5e0b6fedb68114fd1a6dc1678db1277b7a6d859a",
+      "label": "Tommy Nordgren",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/tommy-nordgren.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/tommy-nordgren.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/tommy-nordgren.jpg"
+    },
+    {
+      "key": "tunnelbana-tobbe",
+      "path": "avatars/oct-2019/tunnelbana-tobbe.jpg",
+      "sheet": "originals/oct-2019/sheet-28.png",
+      "box_ltrb": [
+        1332,
+        445,
+        1772,
+        885
+      ],
+      "sha256": "ef66c78214f782e68fce4f8b07c313260eb727b7b9069aef95e198e5182f74bc",
+      "label": "tunnelbana_tobbe",
+      "visibility": "Existing profile scope only; anonymous non-face account image",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/tunnelbana-tobbe.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/tunnelbana-tobbe.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/tunnelbana-tobbe.jpg"
+    },
+    {
+      "key": "viktor-sandberg",
+      "path": "avatars/oct-2019/viktor-sandberg.jpg",
+      "sheet": "originals/oct-2019/sheet-01.png",
+      "box_ltrb": [
+        889,
+        445,
+        1328,
+        884
+      ],
+      "sha256": "392a0ae2b07c225f3d838b9e45765d9adce2eee28d97bf2f7544c58248be6655",
+      "label": "Viktor Sandberg",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/viktor-sandberg.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/viktor-sandberg.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/viktor-sandberg.jpg"
+    },
+    {
+      "key": "yann-lecun",
+      "path": "avatars/oct-2019/yann-lecun.jpg",
+      "sheet": "originals/oct-2019/sheet-24.png",
+      "box_ltrb": [
+        1332,
+        2,
+        1772,
+        442
+      ],
+      "sha256": "7253704401f3b27ee7d948370edea396ad1b86140206f99b970b0e1480fb524b",
+      "label": "Yann LeCun",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/yann-lecun.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/yann-lecun.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/yann-lecun.jpg"
+    },
+    {
+      "key": "yoshua-bengio",
+      "path": "avatars/oct-2019/yoshua-bengio.jpg",
+      "sheet": "originals/oct-2019/sheet-24.png",
+      "box_ltrb": [
+        2,
+        446,
+        441,
+        885
+      ],
+      "sha256": "f2f4dd24084edf5cf43c912b2dc541e440ffe3ee2863955cd6451b11c6933a04",
+      "label": "Yoshua Bengio",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/yoshua-bengio.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/yoshua-bengio.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/yoshua-bengio.jpg"
+    },
+    {
+      "key": "yuki-arai",
+      "path": "avatars/oct-2019/yuki-arai.jpg",
+      "sheet": "originals/oct-2019/sheet-26.png",
+      "box_ltrb": [
+        2,
+        444,
+        441,
+        883
+      ],
+      "sha256": "b38f7c43605a555133691c32f690fa1c622445e8b8fccc5d4ff0e5445f05c74c",
+      "label": "Yuki Arai",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/yuki-arai.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/yuki-arai.jpg"
+    },
+    {
+      "key": "zahra-hussaini",
+      "path": "avatars/oct-2019/zahra-hussaini.jpg",
+      "sheet": "originals/oct-2019/sheet-24.png",
+      "box_ltrb": [
+        446,
+        446,
+        885,
+        885
+      ],
+      "sha256": "c889c9b962a16b5c7976c1ae1e9cfb1e8f18b6a0668e8aae5384dbe2b3759e75",
+      "label": "Zahra Hussaini",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/zahra-hussaini.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/zahra-hussaini.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/zahra-hussaini.jpg"
+    },
+    {
+      "key": "zahra-mohammadi",
+      "path": "avatars/oct-2019/zahra-mohammadi.jpg",
+      "sheet": "originals/oct-2019/sheet-24.png",
+      "box_ltrb": [
+        889,
+        446,
+        1328,
+        885
+      ],
+      "sha256": "63dad56a32ab6e6de02d3dbe7d8cd86a385ed2063179ee3573442776f4035b3b",
+      "label": "Zahra Mohammadi",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/zahra-mohammadi.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/zahra-mohammadi.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/zahra-mohammadi.jpg"
+    },
+    {
+      "key": "zain-ahmed",
+      "path": "avatars/oct-2019/zain-ahmed.jpg",
+      "sheet": "originals/oct-2019/sheet-24.png",
+      "box_ltrb": [
+        1332,
+        446,
+        1771,
+        885
+      ],
+      "sha256": "f978787397d28767c0ce27a93e8f33f47875fbc3b71cecfd6fdbaa5d78fb0289",
+      "label": "Zain Ahmed",
+      "visibility": "Existing profile scope only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/zain-ahmed.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/zain-ahmed.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/zain-ahmed.jpg"
+    },
+    {
+      "key": "zarghuna-mazari",
+      "path": "avatars/oct-2019/zarghuna-mazari.jpg",
+      "sheet": "originals/oct-2019/sheet-25.png",
+      "box_ltrb": [
+        2,
+        2,
+        442,
+        442
+      ],
+      "sha256": "a62fdc5dc82a29353fd0226658d621333c288e467d52f77627aa9ac7f299f386",
+      "label": "Zarghuna Mazari",
+      "visibility": "Cavalry members only",
+      "current_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/oct-2019/zarghuna-mazari.jpg",
+      "backup_url": "https://github.com/Elias453/ilyas-narrator-images/raw/main/avatars/oct-2019/zarghuna-mazari.jpg",
+      "previous_url": "https://raw.githubusercontent.com/Elias453/ilyas-narrator-images/main/avatars/jan-2018/zarghuna-mazari.jpg"
+    }
+  ]
+}
